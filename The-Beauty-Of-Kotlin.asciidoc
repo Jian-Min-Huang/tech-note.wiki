@@ -1,0 +1,11 @@
+== Extensions
+
+replace util in java
+
+== Scope Functions
+
+more functional programming
+
+== Null Check
+
+try to solve npe
