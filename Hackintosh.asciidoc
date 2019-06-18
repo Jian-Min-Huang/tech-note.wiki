@@ -94,7 +94,7 @@
 * 按照 Unibeast 步驟安裝至隨身碟
 * fixshutdown打勾, darkwake=1
 * add USBInjectAll.kext to /EFI/CLOVER/kexts/Other for solving No entry / Prohibited sign
-* 調整 bios, 請參考 [https://hackintosher.com/builds/asus-rog-strix-z370-g-hackintosh-guide-matx-build/](https://hackintosher.com/builds/asus-rog-strix-z370-g-hackintosh-guide-matx-build/)
+* 調整 bios, 請參考 https://github.com/Jian-Min-Huang/tech-note/blob/master/doc/ASUS%20ROG%20STRIX%20Z370-G%20Hackintosh%20Guide%20mATX%20Build%20-%20Hackintosher.pdf[bios]
 * remove /EFI/drivers64/AptioMemoryFix-64.efi, add OsxAptioFix2Drv-64.efi, 請 google mojave install freezes with 2 minutes left
 * 隨身碟開機安裝 -&gt; 重開 -&gt; 進入硬碟 -&gt; 繼續安裝
 * 這個狀況 可關機 有網路 沒聲音
