@@ -1,5 +1,6 @@
 * [Hackintosh](https://github.com/Jian-Min-Huang/tech-note/wiki/Hackintosh)
 * [Comprehensive Project Base](https://github.com/Jian-Min-Huang/tech-note/wiki/Comprehensive-Project-Base)
 * [Java 8 3+1 Artifact](https://github.com/Jian-Min-Huang/tech-note/wiki/Java-8-3-plus-1-Artifact)
-* [High Concurrency Architecture](https://github.com/Jian-Min-Huang/tech-note/wiki/High-Concurrency-Architecture)
+* [High Concurrency Update Query Architecture](https://github.com/Jian-Min-Huang/tech-note/wiki/High-Concurrency-Update-Query-Architecture)
+* [High Concurrency Task Architecture](https://github.com/Jian-Min-Huang/tech-note/wiki/High-Concurrency-Task-Architecture)
 * [The Beauty of Kotlin](https://github.com/Jian-Min-Huang/tech-note/wiki/The-Beauty-Of-Kotlin)
