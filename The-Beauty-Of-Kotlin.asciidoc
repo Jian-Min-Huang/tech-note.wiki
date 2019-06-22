@@ -2,10 +2,16 @@
 
 replace util in java
 
-== Scope Functions
-
-more functional programming
+== Scope Functions (add readability for functional literal) 
+==== let it last
+==== run this last
+==== also it this
+==== apply this this
+==== with
 
 == Null Check
 
 try to solve npe
+
+== other
+==== takeif & takeUnless
