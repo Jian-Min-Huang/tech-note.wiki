@@ -5,6 +5,7 @@
 * [Web Crawler](https://github.com/Jian-Min-Huang/tech-note/wiki/Web-Crawler)
 * [High Concurrency Update Query Architecture](https://github.com/Jian-Min-Huang/tech-note/wiki/High-Concurrency-Update-Query-Architecture)
 * [High Concurrency Task Architecture](https://github.com/Jian-Min-Huang/tech-note/wiki/High-Concurrency-Task-Architecture)
+* [Deployment Type Revolution](https://github.com/Jian-Min-Huang/tech-note/wiki/deployment-type-revolution)
 * [Process Thread Routine](https://github.com/Jian-Min-Huang/tech-note/wiki/Process-Thread-Routine)
 * [The Beauty of Kotlin](https://github.com/Jian-Min-Huang/tech-note/wiki/The-Beauty-Of-Kotlin)
 * Summary
