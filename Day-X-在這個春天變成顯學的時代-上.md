@@ -1,1 +1,1 @@
-* fjiefef
+* di, ioc, 跟以前程式的差別
