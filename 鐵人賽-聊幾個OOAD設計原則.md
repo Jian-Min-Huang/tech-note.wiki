@@ -5,3 +5,5 @@
 * Program to an Interface Not an Implementation
 * Favor Object Composition over Class Inheritance
 * kiss
+
+https://github.com/dwmkerr/hacker-laws
