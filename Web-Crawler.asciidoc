@@ -1,8 +1,0 @@
-==== get, regular
-==== api invoke
-==== jsoup
-==== selenium
-
-==== cronjob or quartz
-==== reactor
-==== routine
