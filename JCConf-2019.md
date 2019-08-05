@@ -1,14 +1,14 @@
 # Home Page
 * https://jcconf.tw/2019/
 
-# Avatuator
+# Avatar
 
 # About Me
 > Huang Jian-Min ✨
 >
 > wide range skill set backend engineer 😎
 > 
-> Research, Coding, DB, Ops, Infra. 😵
+> Research, Architecture, Coding, DB, Ops, Infra. 😵
 > 
 > mainly write Java but also ❤️ Scala & Kotlin 👍🏻
 >
