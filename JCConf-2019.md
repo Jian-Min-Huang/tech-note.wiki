@@ -16,6 +16,8 @@
 > http://github.jianminhuang.cc 🇹🇼
 > 
 > http://linkedin.jianminhuang.cc 💎
+>
+> http://note.jianminhuang.cc 📔
 
 # Subject
 > Deploy your Application from Container to Kubernetes
