@@ -11,11 +11,11 @@
 > 
 > Research, Architecture, Coding, DB, Ops, Infra. 😵
 > 
-> mainly write Java but also ❤️ Scala & Kotlin 👍🏻
+> mainly write Java but also ❤️ Scala & Kotlin 🚀
 >
-> http://github.jianminhuang.cc
+> http://github.jianminhuang.cc 🇹🇼
 > 
-> http://linkedin.jianminhuang.cc
+> http://linkedin.jianminhuang.cc 💎
 
 # Subject
 > Deploy your Application from Container to Kubernetes
