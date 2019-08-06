@@ -18,7 +18,7 @@
 > http://linkedin.jianminhuang.cc
 
 # Subject
-* Deploy your Application from Container to Kubernetes
+> Deploy your Application from Container to Kubernetes
 
 # Introduction
 ```
