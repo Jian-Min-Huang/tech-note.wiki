@@ -5,21 +5,14 @@
 ![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/Avatar.jpg)
 
 # About Me
-> TWJUG Slack, @Vincent Huang
-> 
-> 😎 wide range skill set backend engineer
->
-> 🧐 Research, Architechure, Coding, DB, Ops, Infra.
->
-> 👨‍💻 mainly write Java but also ❤️Scala & Kotlin 🚀
->
-> 🇹🇼 http://github.jianminhuang.cc
->
-> 💎 http://linkedin.jianminhuang.cc
->
-> 📔 http://note.jianminhuang.cc
->
-> 📧 yfr.huang@hotmail.com
+* TWJUG Slack, @Vincent Huang
+* 😎 wide range skill set backend engineer
+* 🧐 Research, Architechure, Coding, DB, Ops, Infra.
+* 👨‍💻 mainly write Java but also ❤️Scala & Kotlin 🚀
+* 🇹🇼 http://github.jianminhuang.cc
+* 💎 http://linkedin.jianminhuang.cc
+* 📔 http://note.jianminhuang.cc
+* 📧 yfr.huang@hotmail.com
 
 # Subject
 > Deploy your Application from Container to Kubernetes
