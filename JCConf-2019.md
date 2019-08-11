@@ -5,6 +5,8 @@
 ![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/Avatar.jpg)
 
 # About Me
+> TWJUG Slack, @Vincent Huang
+> 
 > 😎 wide range skill set backend engineer
 >
 > 🧐 Research, Architechure, Coding, DB, Ops, Infra.
