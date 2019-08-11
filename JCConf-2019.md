@@ -5,19 +5,19 @@
 ![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/Avatar.jpg)
 
 # About Me
-> Huang Jian-Min ✨
+> 😎 wide range skill set backend engineer
 >
-> wide range skill set backend engineer 😎
-> 
-> Research, Architecture, Coding, DB, Ops, Infra. 😵
-> 
-> mainly write Java but also ❤️ Scala & Kotlin 🚀
+> 🧐 Research, Architechure, Coding, DB, Ops, Infra.
 >
-> http://github.jianminhuang.cc 🇹🇼
-> 
-> http://linkedin.jianminhuang.cc 💎
+> 👨‍💻 mainly write Java but also ❤️ Scala & Kotlin 🚀
 >
-> http://note.jianminhuang.cc 📔
+> 🇹🇼 http://github.jianminhuang.cc
+>
+> 💎 http://linkedin.jianminhuang.cc
+>
+> 📔 http://note.jianminhuang.cc
+>
+> 📧 yfr.huang@hotmail.com
 
 # Subject
 > Deploy your Application from Container to Kubernetes
