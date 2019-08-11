@@ -9,7 +9,7 @@
 >
 > 🧐 Research, Architechure, Coding, DB, Ops, Infra.
 >
-> 👨‍💻 mainly write Java but also ❤️ Scala & Kotlin 🚀
+> 👨‍💻 mainly write Java but also ❤️Scala & Kotlin 🚀
 >
 > 🇹🇼 http://github.jianminhuang.cc
 >
