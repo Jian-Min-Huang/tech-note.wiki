@@ -90,18 +90,3 @@ peek Intermediate vs. Terminal Operations [https://www.baeldung.com/java-streams
 ... 講古
 
 [Oralce官網](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-C23AFD78-C777-460B-8ACE-58BE5EA681F6)
-
-# Java 10 var來了
-... 講古
-
-[Oralce官網](https://www.oracle.com/technetwork/java/javase/10-relnote-issues-4108729.html)
-
-# Java 11 LTS after 8
-... 講古
-
-[Oralce官網](https://www.oracle.com/technetwork/java/javase/11-relnote-issues-5012449.html#NewFeature)
-
-# Java 12 Pattern Match !?
-... 講古
-
-[Oralce官網](https://www.oracle.com/technetwork/java/javase/12-relnote-issues-5211422.html#NewFeature)
