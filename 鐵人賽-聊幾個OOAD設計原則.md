@@ -1,6 +1,9 @@
 Robert C. Martin
 
 * sollid
+
+http://wiki.c2.com/?XpSimplicityRules
+
 * dry
 * srp
 * YAGNI
