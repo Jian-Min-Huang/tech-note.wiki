@@ -19,3 +19,5 @@ https://www.ithome.com.tw/voice/97462
 
 https://github.com/dwmkerr/hacker-laws
 https://ihower.tw/blog/archives/1960
+
+http://teddy-chen-tw.blogspot.com/search/label/%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88
