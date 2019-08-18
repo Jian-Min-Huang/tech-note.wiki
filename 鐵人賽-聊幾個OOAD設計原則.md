@@ -1,3 +1,5 @@
+Robert C. Martin
+
 * sollid
 * dry
 * srp
@@ -8,3 +10,4 @@
 * kiss
 
 https://github.com/dwmkerr/hacker-laws
+https://ihower.tw/blog/archives/1960
