@@ -1,7 +1,7 @@
 # Java 7 齊步走
-小弟踏入業界的起跑點是1.6, 之前的演進只能請大家拜讀Google大神的介紹。
+敝人踏入業界的起跑點是Java 6, 之前的演進只能請大家拜讀Google大神的介紹。
 
-再這邊我們會從1.7開始講一些有感的演進，詳細的的我還是會放上Oracle官方和OpenJDK的連結
+在這邊我會從Java 7開始講一些有感的演進，詳細的我還是會放上Oracle官方和OpenJDK的連結。
 
 公告的新特性 [Oralce官網](https://www.oracle.com/technetwork/java/javase/jdk7-relnotes-418459.html)[OpenJDK官網](https://openjdk.java.net/projects/jdk7/features/)
 
@@ -34,11 +34,15 @@ https://www.oschina.net/news/20119/new-features-of-java-7
 ### 同时捕获多个异常处理
 
 # Java 8 3+1神器
-重要的一個里程碑，目前一堆人的生產環境應該都卡在這裡，原因大概與Java 9的大變動、與 Google 的官司、Oracle 決定推行收費政策脫不了干係。
+重要的一個里程碑，目前很多人的生產環境都卡在這裡。
 
-但之所以讓人願意採用，也是因為一路版本升上來這算是達到一個空前絕後的好，論速度、穩定度、支援度等等表現都非常不錯。
+原因大概與Java 9的大變動和Oracle決定推行收費政策有一點關係。
 
-我覺得從 Java 8 開始就開始大幅借鏡並移植其他語言有的特性，讓這顆大樹也冒出了不少新芽。 
+但之所以讓人願意採用，也是因為一路版本升上來到這裡算是一個空前絕後的好。
+
+論速度、穩定度、支援度表現都非常不錯。
+
+而從Java 8開始就大幅借鏡並移植其他語言有的特性，讓這顆老樹也冒出了不少新芽。 
 
 公告的新特性 [Oralce官網](https://www.oracle.com/technetwork/java/javase/8-whats-new-2157071.html)[OpenJDK官網](https://openjdk.java.net/projects/jdk8/features)
 
@@ -47,15 +51,15 @@ https://www.oschina.net/news/20119/new-features-of-java-7
 ### 1
 
 # Java 9 模組化
-為這個勇氣可嘉的作法致敬，但效果如何卻是後話。
+為模組化這個勇氣可嘉的作法致敬，但效果如何卻是後話。
 
 長遠發展來看，模組化絕對是不可避的趨勢。
 
-但變動太大的結果使得這次的升級不若java 6 -> 7 -> 8 一樣順暢。
+但變動太大的結果使得這次的升級不若Java 6 -> 7 -> 8 一樣順暢。
 
-框架跟函式庫跟不上，一堆人都卡在java 8 不升 9，哈哈。
+框架跟函式庫跟不上，一堆人都卡在Java 8不升9，哈哈。
 
-不過 java 9 還是出了許多有意義的功能，讓我們接著看下去。
+不過Java 9還是出了許多有意義的功能，讓我們接著看下去。
 
 公告的新特性 [Oralce官網](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-C23AFD78-C777-460B-8ACE-58BE5EA681F6)[OpenJDK官網](https://openjdk.java.net/projects/jdk9/)
 
