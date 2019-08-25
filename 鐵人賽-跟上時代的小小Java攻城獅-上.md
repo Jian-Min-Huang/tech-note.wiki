@@ -44,7 +44,7 @@ https://www.oschina.net/news/20119/new-features-of-java-7
 
 以下是本人節錄的重點。
 
-### 
+### 1
 
 # Java 9 模組化
 為這個勇氣可嘉的作法致敬，但效果如何卻是後話。
