@@ -36,13 +36,13 @@
 # Java 11 LTS after 8
 Java 11又是一個重要里程碑，因為他是Java 8之後第一個LTS(延伸支援到2026/09)。
 
-很有可能大家會跳過9、10直接上11，只是目前躊躇不前估計也是框架何工具的支援度不完全。
+很有可能大家會跳過9、10直接上11，只是目前躊躇不前估計也是框架和工具的支援度不完全。
 
 Spring宣布將在5.1版本後支援11，不過倒不是下面所有相依的框架都完美支援。
 
-運氣不好應該還是要踩點小雷的，尤其那種annotation類的最恐怖。
+運氣不好應該還是要踩點小雷的，尤其那種annotation類的最恐怖，如果會影響生產力那還是在等一等。
 
-進入正題，以下是官網公告的新特性 [Oralce官網](https://www.oracle.com/technetwork/java/javase/11-relnote-issues-5012449.html#NewFeature)[OpenJDK官網](https://openjdk.java.net/projects/jdk/11/)。
+公告的新特性 [Oralce官網](https://www.oracle.com/technetwork/java/javase/11-relnote-issues-5012449.html#NewFeature)[OpenJDK官網](https://openjdk.java.net/projects/jdk/11/)。
 
 以下是本人節錄的重點。
 
@@ -56,6 +56,8 @@ Spring宣布將在5.1版本後支援11，不過倒不是下面所有相依的框
 
 # Java 12 Pattern Match !?
 目前最新的Java，整體功能來看，個人給的評價是持續進化的Java語言。
+
+尤其是我最愛的Pattern Match他也終於從Scala和Kotlin抄來了哈哈。
 
 Better late than never lol.
 
