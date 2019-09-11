@@ -150,9 +150,33 @@ LKP核心概念是對類別之間需解耦、弱耦合。只有弱耦合以後�
 > Premature optimization is the root of all evil
 > ― Donald Knuth
 
+
+-----
+
+
+> About Me
+>
+> Jian-Min Huang
+>
+> wide range skill set backend engineer
+> 
+> Research, Architecture, Coding, DB, Ops, Infra.
+> 
+> mainly write Java but also ❤️ Scala, Kotlin and Go
+>
+> http://github.jianminhuang.cc
+> 
+> http://linkedin.jianminhuang.cc
+> 
+> http://note.jianminhuang.cc
+>
+> yfr.huang@hotmail.com
+
+```
 https://www.itread01.com/content/1550434530.html
 http://wiki.c2.com/?XpSimplicityRules
 https://www.ithome.com.tw/voice/97462
 https://github.com/dwmkerr/hacker-laws
 https://ihower.tw/blog/archives/1960
 http://teddy-chen-tw.blogspot.com/search/label/%E8%BB%9F%E9%AB%94%E8%A8%AD%E8%A8%88
+```
