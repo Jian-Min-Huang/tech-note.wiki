@@ -1,17 +1,24 @@
-# 前言
+### 前言
 
 每個初心者練到一個程度之後，常常跑到網路上問，請問我該怎麼精進自己？
 
-然後有些人這時候就會不負責任的跟他說，去看design pattern。
+然後有些人這時候就會不負責任的跟他說，去看 Design Pattern。
 
 接下來就是看了但是看不懂，在看幾遍還是想撞牆，最後放棄。
 
-我個人是覺得學這些東西還是不要刻意為之，多看開源框架，多看看別人寫的程式碼，在回頭讀一讀。
+這就跟經典笑話一樣：
+
+> 如果你想讓你的朋友放棄學寫程式，教他學 C++
+
+我個人是覺得學這些東西還是不要刻意為之，多看開源框架，多看看別人寫的程式碼，再回頭讀一讀。
 
 從實戰的範例中去體會，多體會幾遍才能理解他的使用情境，這樣才是真正的內化。
 
-# Design Pattern
-### GOF 23
+我在這邊只會提GOF的23個設計模式，但其實設計模式遠不只這些。
+
+我在文末會留下一些關鍵字讓大家延伸閱讀。
+
+### GOF (四人幫是那四人，快去查R)
 ```
 Simple Factory 靜態工廠，XXXFactory.createApi(XXX xxx);
 Factory Method 有四個物件，工廠抽象介面及實作類 還有 產品的抽象介面及實作類，把建構的過程切得更細
@@ -39,17 +46,7 @@ Template Method 用一個抽象類別來定義演算法骨幹，把許多預設�
 Visitor ?
 
 ### multi-thread pattern
-```
-Guarded Suspension
-Producer Consumer
-Thread-Per-Message
-Worker Thread
-Thread Pool
-Future
-Read-Write-Lock
-Two-phase Termination
-Thread-Specific Storage
-```
+* https://openhome.cc/Gossip/DesignPattern/index.html
 
 ### enterprise pattern
 * https://www.enterpriseintegrationpatterns.com/patterns/messaging/
