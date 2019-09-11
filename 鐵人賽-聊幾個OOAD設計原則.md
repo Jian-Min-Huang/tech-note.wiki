@@ -78,7 +78,7 @@ ISP是對介面進行規範的原則，試圖對介面的粒度進行規範。
 核心思想就是說我們必須要審慎的去決定要在哪個物件中創建新的物件。
 畢竟簡單的在 Class A 裡頭 new ClassB 雖然輕鬆寫意，不過這可就是直接了當的耦合。
 如果累積過多物件的關聯，未來改動也是很麻煩的。
-所以像是Dependency Injection或是像諸多的Creator Related Design Pattern都是在處理這樣的事。
+所以像是Dependency Injection或是像諸多的Creational Design Pattern都是在處理這樣的事。
 ```
     
 * Controller
