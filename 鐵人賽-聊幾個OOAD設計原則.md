@@ -116,13 +116,13 @@ LKP核心概念是對類別之間需解耦、弱耦合。只有弱耦合以後�
 邏輯跟不要重複造輪子差不多。
 ```
 
-### Program to an Interface Not an Implementation 面對介面撰寫而不是面對實現 
+### Program to an Interface Not an Implementation
 ```
 物件之間彼此的溝通應盡量以抽象類別或是介面來溝通而非實作類 (善用多型)
 概念類似DIP，試圖做到物件之間的解耦，未來在修改時可直接替換實作，降低修改的副作用
 ```
 
-### Favor Object Composition over Class Inheritance 優先使用合成代替繼承 
+### Favor Object Composition over Class Inheritance
 ```
 繼承的優點是可以把重複的屬性及行為移至父類別，使得繼承的子類別可以直接獲得這個屬性及方法，以避免DRY
 但父類別的方法不一定永遠合適使用，在不斷的繼承衍生類別時常有覆寫父類別屬性及方法或是委託父類別來操作的情境
@@ -143,7 +143,7 @@ LKP核心概念是對類別之間需解耦、弱耦合。只有弱耦合以後�
 需要維護修改時，就變更不同的實作方法即可
 ```
 
-### Avoid Premature Optimization 避免過早優化
+### Avoid Premature Optimization
 除非你的程式碼執行的比你想像中的要慢，否則別去優化。
 假如你真的想優化，就必須先想好如何用資料證明，它的速度變快了。
 畢竟不必要的改動也不一定對於結果有顯著的幫助，而且過早改動很容易跟其他原則有衝突。
