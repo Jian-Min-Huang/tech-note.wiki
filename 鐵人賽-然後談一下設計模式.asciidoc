@@ -50,3 +50,25 @@ Visitor ?
 
 ### enterprise pattern
 * https://www.enterpriseintegrationpatterns.com/patterns/messaging/
+
+
+-----
+
+
+> About Me
+>
+> Jian-Min Huang
+>
+> wide range skill set backend engineer
+> 
+> Research, Architecture, Coding, DB, Ops, Infra.
+> 
+> mainly write Java but also ❤️ Scala, Kotlin and Go
+>
+> http://github.jianminhuang.cc
+> 
+> http://linkedin.jianminhuang.cc
+> 
+> http://note.jianminhuang.cc
+>
+> yfr.huang@hotmail.com
