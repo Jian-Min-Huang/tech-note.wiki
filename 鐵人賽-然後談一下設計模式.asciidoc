@@ -46,10 +46,10 @@ Template Method 用一個抽象類別來定義演算法骨幹，把許多預設�
 Visitor ?
 ```
 
-### multi-thread pattern
+### Multi-Thread Pattern
 * https://openhome.cc/Gossip/DesignPattern/index.html
 
-### enterprise pattern
+### Enterprise Pattern
 * https://www.enterpriseintegrationpatterns.com/patterns/messaging/
 
 
