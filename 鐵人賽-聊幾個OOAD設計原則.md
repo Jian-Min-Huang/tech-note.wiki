@@ -183,9 +183,11 @@ LKP核心概念是對類別之間需解耦、弱耦合。只有弱耦合以後�
 ```
 
 ### Avoid Premature Optimization
+```
 除非你的程式碼執行的比你想像中的要慢，否則別去優化。
 假如你真的想優化，就必須先想好如何用資料證明，它的速度變快了。
 畢竟不必要的改動也不一定對於結果有顯著的幫助，而且過早改動很容易跟其他原則有衝突。
+```
 > Premature optimization is the root of all evil
 > ― Donald Knuth
 
