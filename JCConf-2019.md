@@ -8,7 +8,7 @@
 * TWJUG Slack, @Vincent Huang
 * 😎 wide range skill set backend engineer
 * 🧐 Research, Architechure, Coding, DB, Ops, Infra.
-* 👨‍💻 mainly write Java but also ❤️Scala, Kotlin and Go 🚀
+* 👨‍💻 mainly write Java but also ❤️ Scala, Kotlin and Go 🚀
 * 🇹🇼 http://github.jianminhuang.cc
 * 💎 http://linkedin.jianminhuang.cc
 * 📔 http://note.jianminhuang.cc
