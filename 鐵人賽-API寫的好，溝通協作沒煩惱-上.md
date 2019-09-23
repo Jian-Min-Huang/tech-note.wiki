@@ -5,18 +5,16 @@
 
 那古早時代到底是怎麼寫 API 的咧，其實不一定多古早，只是情境可能不一定每個人遇的到，這邊講一講我遇過的好了。
 
-這邊的的文件，指的並不是 PM 在撰寫的需求文件。而是 RD 常會面臨到的 Coding Document。
+一個當然是函式庫的方式 .jar 檔給別人引入，通常什麼核心函式庫很長這樣做。另外像是開源的函式庫也是這樣，這還有延伸問題是函式庫相依，不過這我們今天不討論。
 
-如果你的程式碼易讀並加上適當的標記，透過工具應該可以產生出可讀的文件，javadoc 就是這麼個邏輯。不過前提當然是你的程式真的要易讀，哈哈。
+另外還有一個 RMI (Remote Method Invoke)，遠程方法調用，聽起來就很白話。就是幫你的 local method 加上網路層可以遠端呼叫，算是 Java 實作 RPC (Remote Process Call) 的一個方法。
 
-而除了這種 Coding Document 之外，因應 Microservice 紅到你不要不要的今天。今天其實我是要講 REST Doc 的。
+進階的像是 Akka 那種 message 當 method invoke 的風格，或是 socket 接收命令的這種作法，今天都不再我們的討論範圍 (那你講那麼多屁話是想被毆飛嗎)
 
-也就是身為後端你不可以能不做的日常生活，開 API。最常見是的 RESTFul 風格，也就是 HTTP 協議，當然我也是挺推薦 gRPC 但我跟他還沒熟到可以跟大家介紹，哈哈。
+哈哈，開頭讓我廢話一下嘛，我們今天要講的主題而是主流為主，就是 HTTP 啦 (還是有人想聽其他的協定，我不信 XD)
 
-做為這樣一件跟喝水吃飯一樣簡單的事情，如何開的好，除了設計優良之外，好的文件也能幫助你溝通。今天會針對 Swagger 和 Spring REST Docs 來介紹
+### HTTP (HyperText Transfer Protocol)
 
-* swagger
-* clean code, code as doc, test as doc
 
 
 -----
