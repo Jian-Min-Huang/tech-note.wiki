@@ -1,8 +1,0 @@
-* COSCUP Q3 (2019/08/17)
-* Modern Web Q3 (2019/08/28)
-* TWJUG Q4 (2019/10/04)
-* DevOpsDay Taipei Q4 (2019/10/16)
-* SpringOne Platform Q4 (2019/10/07)
-* Oracle Code One Q3 (2019/09/16)
-* GOTO Q2,Q3,Q4 (*)
-* Aws Summit * (*)
