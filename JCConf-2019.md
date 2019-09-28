@@ -37,7 +37,7 @@
 ```
 
 # Slide
-* https://docs.google.com/presentation/d/1fvGGNiT8N1b5BNw-VUhKABK868c7jkuMMEhzcjsrLQ8
+* https://docs.google.com/presentation/d/1PtIvXDpw8TGJRA1-ntcQETWLnbrfWlay5haxacoFWho
 
 # Youtube
 * https://www.youtube.com/?gl=TW&hl=zh-TW
