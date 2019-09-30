@@ -3,7 +3,7 @@
 
 我無意去詳細解釋 DevOps 這名詞，因為其實我覺得有好多過去及今年的鐵人賽的文章都已介紹過，同樣的我想做的是從我的實戰經驗來分享這件事。
 
-### 經典三環 DEV QA IT
+### 經典三環 DEV QA OP
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Devops.svg/1200px-Devops.svg.png)
 
 意思就是這三個 Team 都不行烙跑，通通要拿去做雞精 (誤)
