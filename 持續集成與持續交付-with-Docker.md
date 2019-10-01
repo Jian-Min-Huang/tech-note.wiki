@@ -17,8 +17,7 @@ $ vagrant upload -> $ docker push
 
 ![](https://msdnshared.blob.core.windows.net/media/2017/11/dockerpull.png)
 
-再來是 slow 的問題，因為他根本一開始不處理 Windows 用戶，又設計了一套資源共用的架構，等於是一個 VM 裡面跑很多個 Container，輕而巧
-自然就快的起來，可以參考下圖。
+再來是 slow 的問題，因為他根本一開始不處理 Windows 用戶，又設計了一套資源共用的架構，等於是一個 VM 裡面跑很多個 Container，輕而巧自然就快的起來，可以參考下圖。
 
 ![](https://www.aquasec.com/wiki/download/attachments/2854889/Container_VM_Implementation.png?version=1&modificationDate=1520172703952&api=v2)
 
