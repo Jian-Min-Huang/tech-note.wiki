@@ -74,12 +74,12 @@
 |BCM943602CS
 
 |ACCESSORIES
-|TP-Link
-|TL-WN725N
-
-|ACCESSORIES
 |aibo
 |Bluetooth V4.0 微型藍芽傳輸器
+
+|ACCESSORIES
+|TP-Link
+|TL-WN725N
 |===
 
 === Tools
