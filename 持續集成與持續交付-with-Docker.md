@@ -1,40 +1,28 @@
 ### 前言
-CI (Continuous Integration) 和 CD (Continuous Delivery)，差別在 CD 比 CI 多最後一步發布，所以 CI 算是比較像基底的的概念。而短短的四個英文單字，可以說在 DevOps 一連串步驟中扮演十分重要的角色，今天要來從概念上以及使用工具上來做探討。
+昨天的最後一句是，CD 混著環境一起講比較合理，所以重點就是環境這東西。因為 CI 只到打包，CD 是到部屬，一牽扯到環境，手法上就會有一些花樣可以討論。那麼今天貫穿主軸的 keyword 是 docker，我們開始囉！
 
-### Idea
-邊開發邊建置在靜態語言中可以檢查語法上的錯誤，動態語言則需加上測試 (這也是為什麼 TDD 在 JS 較紅)。但即使本地不跑建置，最少也該掛在 VCS 的 pre-commit hook 跑一遍 (什麼你說你家沒有 VCS！？ Umm，施主快逃阿)，畢竟你推一個連建置都會失敗的版本上去，基本上是不被允許的。
-![](https://imgur.com/UUb3hjh)
+### Before We Containerize
+還記得以前剛入行的時候整天抱著一台實體機在裝 Linux，然後依序裝上一堆服務之後，裝個 JRE，手動的把打包結果丟上去換版，後來厲害一點，把這個流程換成 bash 加強自動化流程。而到了雲時代，無論是私有或是公有，我們都已經鮮少碰到實體機，我們面向 VM，基礎設施的基底是虛擬機，換成熟知的公有雲就是 AWS EC2 或是 GCP GCE。
 
-另外如果你家有寫 Unit Test，如果你家有跑靜態程式碼分析，如果你家有跑自動化測試，如果你家有跑報表，如果 ... 你家什麼都沒跑，好啦不要難過，多的是人家裡一個都沒做的，呵呵。回歸正題，這些動作如果可以抽離出來由一個額外的 worker 來做，有推就 build，想 build 就 build，定時來 build (簡直慣老闆，毆飛)，應該是會一件很開心的事。所以當你把這個概念用一個軟體實作出來，就是 CI 工具了。
+如果你部屬的單位是一台，手動還輕鬆寫意，如果你部屬的單位慢慢的變大，繼續手動下去可能會讓你回不了家 (誤)。基礎設施即代碼 (Infrastructure as Code) 在這個潮流之下誕生，無論是 Puppet、Chef、Ansible、Terraform、Vagrant、Packer 等等，都先後大紅大紫，有些紅到現在還在紅。透過代碼化加上工具一次控制多台 VM 變成輕鬆的一件事，你的 CD 基植於上自然如虎添翼，畢竟如果你可以更輕鬆的控制環境代表測試也能做的更輕鬆，無論是迴歸測試、冒煙測試、壓力測試等等。
 
-CI 就只到建出來，CD 包含要部屬到環境上給 QA 做手動測試或是跑自動化測試。
-
-### Tool
-第一個 CI 工具已經不可考，不過我今天是來聊聊現在火紅的幾個 (介紹的順序純粹小弟開心，不代表什麼，哈哈)。功能上發展到今天我覺得大家大同小異，不過在激烈的競爭之下，各家也是慢慢走出一些特色來，所以市場區隔我覺得是很明顯的。
-
-* Travis CI
+### Docker
+那既然上面那麼棒，為什麼還有 Docker 竄出頭的機會？我覺得這跟他精準需求切入還有聰明設計有關。Docker 其實非常像 Vagrant，設計跟語法上就可以看到非常多相似的地方，下面舉三個例子。
 ```
-GitHub 愛好者都應該知道這個，加上 .travis.yml 就搞定。輕巧開箱即用、公開的 repository 免費和支援豐富，如果是中小型 project 而且用GitHub 做 VCS 這個其實算蠻好用的
+Vagrantfile -> Dockerfile
+$ vagrant package -> $ docker build
+$ vagrant upload -> $ docker push
 ```
+等於是說他吸收了 Vagrant 好的部份，同時解決了商用伺服器 Unix 商想解決的兩大問題 (heavy & slow)，它解決 heavy 的方式是把 image 切成一層一層的，最大程度的覆用映像擋，大家在 docker push or pull 的時候應該都看過類似的。
 
-* Jenkins
-```
-說他最有名應該不會有太多人反對，CI 界的老管家，幫你處理大大小小的事。用 Java 寫的，所以基本上是上天下地包山包海無所不能 (又浮誇了)。我當年最喜歡做的事情就是想辦法把老管家弄到森氣氣 (喔氣氣氣氣氣)。那跟上面 Travis CI 比他有哪些好處呢？首先是自建方便，當年 GitLab CI 那套還沒整個玩起來，然後還有很多餘孽用 SVN (你這樣用 CVS 的要抗議囉)，有介面外掛又豐富，簡直完美情人。而當你專案跟任務大到一個程度單體肯定是不夠的，這個也提供了多 Agent 的作法，至今市佔率還是算蠻高的。
-```
-![](https://jenkins.io/images/logos/fire/fire.svg)
+![](https://msdnshared.blob.core.windows.net/media/2017/11/dockerpull.png)
 
-* TeamCity
-```
-這個聽過的人應該不多，要像我這種死忠 Jetbrains 粉，每年都有繳保護費的可能才有聽過 XDD。1 Server 3 Agent 免費，超過要算錢，跟 J 家的其他產品一樣，主流的該做的都會幫你做好，高級車的概念。不過如果想要客製的，特殊功能的，抱歉我們沒有，去找樓上。
-```
+再來是 slow 的問題，因為他根本一開始不處理 Windows 用戶，又設計了一套資源共用的架構，等於是一個 VM 裡面跑很多個 Container，輕而巧
+自然就快的起來，可以參考下圖。
 
-* GitLab CI
-```
-GitLab 本身其實也是一個 VCS，他家新聞很多，大家應該都略有耳聞。這幾年他的發展我覺得是最讓人驚嘆的，幾乎是用一種 DevOps 全棧式角度去生成他的服務。今年鐵人賽也有不少關於他的介紹，真的蠻厲害，值得一看，重點是他的狐狸標誌我很喜歡。
-```
+![](https://www.aquasec.com/wiki/download/attachments/2854889/Container_VM_Implementation.png?version=1&modificationDate=1520172703952&api=v2)
 
-### 小結語
-上面的 Tool 我都只點到 CI 的層面，原因是我覺得 CD 混著環境一起講比較合理，明天我們會講一篇跟 Docker 一起的，要準時收看喔。
+在加上它借鏡 GitHub 也弄了一個 DockerHub，也組建了一個完整的生命週期，Infrastructure as Source、Image as Artifact 和Container as Instance。於是 Dev 不再只是關心 package 前，Ops 只關心 package 後，現在有了 Docker 連同環境一起包起來，一切變得更方便更靈活更快速，DevOps 和在一起工作，關注點一致，整個才能串在一起搞好 CI & CD。
 
 
 -----
