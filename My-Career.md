@@ -1,10 +1,13 @@
-### 職涯的演進
+### Evolution of Career
 * SYSCOM
 ```
-自學，一支主程式 可以動就好 直接硬寫(不OOP 資料跟行為混在一起)
-自學，自訂函數(不OOP 資料跟行為沒混在一起)
-國票，功能性物件分類(java bean dto vo dao bo util ...)
-國票，系統環境基本
+SELF, One Main Just Run (Not OOP and Data Mix with Behavior)
+SELF, Learn Basic OO (Separate Data and Behavior)
+WATERLAND, Functional Object (Java Bean DTO VO DAO BO UTIL ...)
+WATERLAND, Basic System Environment
+AP
+
+
 亞太，藉參數設定(config)取得基本彈性 crontab定期執行
 中華，Spring Code Type IOC/DI AOP and Programming for Interface not implementation
 自學，用XML設定做出更複雜的設定檔 應用在Reflection及JMX(更多的操作彈性)
@@ -12,8 +15,10 @@
 自學，做好例外處理 學習寫出易測的程式
 紐摩，學習了解框架本質與原始作法
 ```
-
+* RAYHAO
 ```
+
+
 (瑞豪) 學會在不同的狀況選擇適合的框架(工具)
 (瑞豪) 進階議題 SA SD 
                  設計架構(SOA, Microservice, n-Tier)
@@ -87,19 +92,19 @@ akka 第一版開獎
 
 * xTeam Studio
 ```
-XTEAM，Daniel Vincent Ken and Amy Synchronize State
-XTEAM，Get All the Cool Tools Like Open Source Group 
-XTEAM，Ark Platform Finished with Full GCP Solution
-XTEAM，Act The Emma
-XTEAM，Full Automate Utopia
-XTEAM，Ops Lead (Do More DevOps SecOps NetOps China Network)
-XTEAM，TWJUG Monthly Meetup Speaker
-XTEAM，Move to Spring Kotlin and Learn Kotlin Skills from Leo Lin
-XTEAM，4th Party Uniform API Project
-XTEAM，Try to Write First Reactive Function
-XTEAM，Level 1 Oracle DBA
-XTEAM，Distribute Logging and Metrics Issue
-XTEAM，K8s and Cloud Native
-XTEAM，JCConf Yearly Conference Speaker
-XTEAM，11th iThome Iron Man Competition 
+XTEAM, Daniel Vincent Ken and Amy Synchronize State
+XTEAM, Get All the Cool Tools Like Open Source Group 
+XTEAM, Ark Platform Finished with Full GCP Solution
+XTEAM, Act The Emma
+XTEAM, Full Automate Utopia
+XTEAM, Ops Lead (Do More DevOps SecOps NetOps China Network)
+XTEAM, TWJUG Monthly Meetup Speaker
+XTEAM, Move to Spring Kotlin and Learn Kotlin Skills from Leo Lin
+XTEAM, 4th Party Uniform API Project
+XTEAM, Try to Write First Reactive Function
+XTEAM, Level 1 Oracle DBA
+XTEAM, Distribute Logging and Metrics Issue
+XTEAM, K8s and Cloud Native
+XTEAM, JCConf Yearly Conference Speaker
+XTEAM, 11th iThome Iron Man Competition 
 ```
