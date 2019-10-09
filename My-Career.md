@@ -78,27 +78,21 @@
 akka 第一版開獎
 (伯牙) gcp, gke, gcs, gcr, trace, stackdriver, big query, memorystore
 (伯牙) 思考事情做出輕重判斷, 釐清責任(主管)
-(XTEAM) 鐵三角 + Amy 的高度同調狀態
-(XTEAM) 最開放最炫的工具到齊
-(XTEAM) ark-platform完成, 整套gcp solution的經驗
-(XTEAM) Emma站到最前面的經驗
-(XTEAM) 存在於理想的全自動化烏托邦
-(XTEAM) 身兼Ops Lead, 處理更多系統網路環境DB的議題
+
+
+
 
 
 ```
 
 * xTeam Studio
 ```
-XTEAM，
-XTEAM，
-XTEAM，
-XTEAM，
-XTEAM，
-XTEAM，
-XTEAM，
-XTEAM，
-XTEAM，
+XTEAM，Daniel Vincent Ken and Amy Synchronize State
+XTEAM，Get All the Cool Tools Like Open Source Group 
+XTEAM，Ark Platform Finished with Full GCP Solution
+XTEAM，Act The Emma
+XTEAM，Full Automate Utopia
+XTEAM，Ops Lead (Do More DevOps SecOps NetOps China Network)
 XTEAM，TWJUG Monthly Meetup Speaker
 XTEAM，Move to Spring Kotlin and Learn Kotlin Skills from Leo Lin
 XTEAM，4th Party Uniform API Project
