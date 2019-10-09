@@ -3,17 +3,14 @@
 ```
 SELF, One Main Just Run (Not OOP and Data Mix with Behavior)
 SELF, Learn Basic OO (Separate Data and Behavior)
-WATERLAND, Functional Object (Java Bean DTO VO DAO BO UTIL ...)
+WATERLAND, Functional Object (Java Bean, DTO, VO, DAO, BO, UTIL, ...)
 WATERLAND, Basic System Environment
-AP
-
-
-亞太，藉參數設定(config)取得基本彈性 crontab定期執行
-中華，Spring Code Type IOC/DI AOP and Programming for Interface not implementation
-自學，用XML設定做出更複雜的設定檔 應用在Reflection及JMX(更多的操作彈性)
-自學，應用設計模式並符合設計原則(OOAD and Design Pattern)
-自學，做好例外處理 學習寫出易測的程式
-紐摩，學習了解框架本質與原始作法
+APTG, Learn Config for Programming and Crontab for Schedule Trigger
+CHT, Spring Code Type IOC/DI AOP and Programming for Interface Instead of Implementation
+SELF, Use XML for Complex Configuration and Apply Reflection and JMX for More Operation Flexibility
+SELF, Apply Design Pattern and OOAD
+SELF, Learn More about Try Catch Handler and Write Easy Testing Program
+NUMERIX, Learn Essential of Framework and Importance of Native Solution without Framework
 ```
 * RAYHAO
 ```
@@ -61,7 +58,6 @@ AP
        issue for meeting, 
        跨部門合作DS PM RD QA CS INFRA OP 業務 BOSS, 
        每季的檢討
-(自學) 語言特性的本質 (例如純函數 FP method invoke chain 其實也能透過java+dp完成 是看寫的人的態度)
 (自學) 問問題 
        What Why How 
        這個東西用在什麼情境? 
@@ -71,25 +67,27 @@ AP
        問自己能不能更好 ? 
        效能瓶頸在哪 ? 
        自己替自己解答 ?
-(伯牙) Winter & Sport & Lottery Project 
-(伯牙) 好好寫Google Doc
-(伯牙) 同一個東西能不能用不同架構完成 (開獎用mq 改成 actor)
-(伯牙) 更深度的docker應用, private registry, docker-compose, kubenates
-(伯牙) 學會面試人
-(伯牙) 為了別的部門設想（使用docker可以讓他們只學一套）
-(伯牙) 丹尼爾的一系列新政（github flow mr, checkstyle & pmd, gitlab ci/cd pipeline, efk）
-(伯牙) spring clund, k8s
-(伯牙) 更大的架構 (ark-platform), 架構的演進 實體機部署 虛擬機部署() 雲端虛擬化(AWS) 雲端原生化(docker, k8s)
-akka 第一版開獎
-(伯牙) gcp, gke, gcs, gcr, trace, stackdriver, big query, memorystore
-(伯牙) 思考事情做出輕重判斷, 釐清責任(主管)
-
-
-
-
-
 ```
 
+* BOYA
+```
+BOYA, xxx
+BOYA, xxx Follow Kang to Build Team 
+SELF, Different Writing Style Just Decide by You (Pure FP Method Invoke Chain VS Java + Design Pattern)
+SELF, xxx Ask Question (5W2H)
+BOYA, Winter Project (Old but Classic, Nginx Tomcat Oracle)
+BOYA, Sport & Lottery Project (New Architecture with Spring Boot and Docker)
+BOYA, Learn to Write API Document with Google Document
+BOYA, Try to Transform Same Thing but Different Architecture and Compare (Open Draw from MQ -> Akka)
+BOYA, More Deeply Docker (Private Registry, Docker Compose, Kubernetes)
+BOYA, Be a Interviewer
+BOYA, New Policy of Daniel (GitHub Flow, Merge Request, Checkstyle & PMD, GitLab CI/CD Pipeline, EFK)
+BOYA, Spring Cloud with Kubernetes
+BOYA, Microservice Architecture (ark-platform)
+BOYA, First Version Open Draw with Akka but not Fit K8s
+BOYA, Google Cloud Platform (GCE, GKE, GCS, GCR, TRACE & STACKDRIVER, BIG QUERY, MEMORYSTORE, PUB/SUB)
+BOYA, Considering Importance and Judge the Priority and Clarify Responsibility 
+```
 * xTeam Studio
 ```
 XTEAM, Daniel Vincent Ken and Amy Synchronize State
@@ -97,7 +95,7 @@ XTEAM, Get All the Cool Tools Like Open Source Group
 XTEAM, Ark Platform Finished with Full GCP Solution
 XTEAM, Act The Emma
 XTEAM, Full Automate Utopia
-XTEAM, Ops Lead (Do More DevOps SecOps NetOps China Network)
+XTEAM, Ops Lead (Do More DevOps, SecOps, NetOps and China Network)
 XTEAM, TWJUG Monthly Meetup Speaker
 XTEAM, Move to Spring Kotlin and Learn Kotlin Skills from Leo Lin
 XTEAM, 4th Party Uniform API Project
