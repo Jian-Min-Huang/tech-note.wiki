@@ -84,13 +84,12 @@ akka 第一版開獎
 (XTEAM) Emma站到最前面的經驗
 (XTEAM) 存在於理想的全自動化烏托邦
 (XTEAM) 身兼Ops Lead, 處理更多系統網路環境DB的議題
-(XTEAM) 試著當講者 投稿
-(XTEAM) 四方這種大一統的概念
-(XTEAM) java 超進化之 kotlin
-(XTEAM) reactor這酷炫的東西 (akka: 別忘了我)
+
+
 ```
 
 * xTeam Studio
+```
 XTEAM，
 XTEAM，
 XTEAM，
@@ -100,9 +99,13 @@ XTEAM，
 XTEAM，
 XTEAM，
 XTEAM，
-XTEAM，
-XTEAM，
+XTEAM，TWJUG Monthly Meetup Speaker
+XTEAM，Move to Spring Kotlin and Learn Kotlin Skills from Leo Lin
+XTEAM，4th Party Uniform API Project
 XTEAM，Try to Write First Reactive Function
 XTEAM，Level 1 Oracle DBA
 XTEAM，Distribute Logging and Metrics Issue
 XTEAM，K8s and Cloud Native
+XTEAM，JCConf Yearly Conference Speaker
+XTEAM，11th iThome Iron Man Competition 
+```
