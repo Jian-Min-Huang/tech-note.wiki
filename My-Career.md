@@ -1,14 +1,19 @@
-# 職涯的演進
+### 職涯的演進
+* SYSCOM
 ```
-(凌群) 一支主程式 可以動就好 直接硬寫(不OOP 資料跟行為混在一起)
-(凌群) 自訂函數(不OOP 資料跟行為沒混在一起)
-(國票) 功能性物件分類(java bean dto vo dao bo util ...)
-(亞太) 藉參數設定(Config)取得基本彈性
-(中華) Spring Code Type IOC/DI AOP ISP and Programming for Interface not implementation
-(自學) 用 XML 設定做出更複雜的設定檔 應用在 Reflection 及 JMX (更多的操作彈性)
-(自學) 應用設計模式並符合設計原則(OOP(sollid))
-(自學) 做好例外處理 寫出易測的程式
-(紐摩) 必要時使用原始 API 別依賴 Framework
+自學，一支主程式 可以動就好 直接硬寫(不OOP 資料跟行為混在一起)
+自學，自訂函數(不OOP 資料跟行為沒混在一起)
+國票，功能性物件分類(java bean dto vo dao bo util ...)
+國票，系統環境基本
+亞太，藉參數設定(config)取得基本彈性 crontab定期執行
+中華，Spring Code Type IOC/DI AOP and Programming for Interface not implementation
+自學，用XML設定做出更複雜的設定檔 應用在Reflection及JMX(更多的操作彈性)
+自學，應用設計模式並符合設計原則(OOAD and Design Pattern)
+自學，做好例外處理 學習寫出易測的程式
+紐摩，學習了解框架本質與原始作法
+```
+
+```
 (瑞豪) 學會在不同的狀況選擇適合的框架(工具)
 (瑞豪) 進階議題 SA SD 
                  設計架構(SOA, Microservice, n-Tier)
@@ -70,6 +75,7 @@
 (伯牙) 丹尼爾的一系列新政（github flow mr, checkstyle & pmd, gitlab ci/cd pipeline, efk）
 (伯牙) spring clund, k8s
 (伯牙) 更大的架構 (ark-platform), 架構的演進 實體機部署 虛擬機部署() 雲端虛擬化(AWS) 雲端原生化(docker, k8s)
+akka 第一版開獎
 (伯牙) gcp, gke, gcs, gcr, trace, stackdriver, big query, memorystore
 (伯牙) 思考事情做出輕重判斷, 釐清責任(主管)
 (XTEAM) 鐵三角 + Amy 的高度同調狀態
@@ -83,3 +89,20 @@
 (XTEAM) java 超進化之 kotlin
 (XTEAM) reactor這酷炫的東西 (akka: 別忘了我)
 ```
+
+* xTeam Studio
+XTEAM，
+XTEAM，
+XTEAM，
+XTEAM，
+XTEAM，
+XTEAM，
+XTEAM，
+XTEAM，
+XTEAM，
+XTEAM，
+XTEAM，
+XTEAM，Try to Write First Reactive Function
+XTEAM，Level 1 Oracle DBA
+XTEAM，Distribute Logging and Metrics Issue
+XTEAM，K8s and Cloud Native
