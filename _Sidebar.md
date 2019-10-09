@@ -2,5 +2,5 @@
 * [JCConf 2019](https://github.com/Jian-Min-Huang/tech-note/wiki/JCConf-2019)
 * [第11屆 IT邦幫忙鐵人賽 目錄](https://github.com/Jian-Min-Huang/tech-note/wiki/%E7%AC%AC11%E5%B1%86-IT%E9%82%A6%E5%B9%AB%E5%BF%99%E9%90%B5%E4%BA%BA%E8%B3%BD-%E7%9B%AE%E9%8C%84)
 * [Hackintosh](https://github.com/Jian-Min-Huang/tech-note/wiki/Hackintosh)
-* [跟上時代的小小Java攻城獅 1.7 1.8 1.9](https://github.com/Jian-Min-Huang/tech-note/wiki/%E8%B7%9F%E4%B8%8A%E6%99%82%E4%BB%A3%E7%9A%84%E5%B0%8F%E5%B0%8FJava%E6%94%BB%E5%9F%8E%E7%8D%85-1.7-1.8-1.9)
-* [跟上時代的小小Java攻城獅 1.10 1.11 1.12](https://github.com/Jian-Min-Huang/tech-note/wiki/%E8%B7%9F%E4%B8%8A%E6%99%82%E4%BB%A3%E7%9A%84%E5%B0%8F%E5%B0%8FJava%E6%94%BB%E5%9F%8E%E7%8D%85-1.10-1.11-1.12)
+* [Brief Introduce Java 7 8 9](https://github.com/Jian-Min-Huang/tech-note/wiki/brief-introduce-java-7-8-9)
+* [Brief Introduce Java 10 11 12](https://github.com/Jian-Min-Huang/tech-note/wiki/brief-introduce-java-10-11-12)
