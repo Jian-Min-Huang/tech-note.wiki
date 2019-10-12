@@ -81,7 +81,7 @@ BOYA, First Version Open Draw with Akka but not Fit K8s
 BOYA, Google Cloud Platform (GCE, GKE, GCS, GCR, TRACE & STACKDRIVER, BIG QUERY, MEMORYSTORE, PUB/SUB)
 BOYA, Considering Importance and Judge the Priority and Clarify Responsibility 
 ```
-* xTeam Studio 2019/03
+### xTeam Studio 2019/03
 ```
 XTEAM, Daniel Vincent Ken and Amy Synchronize State
 XTEAM, Get All the Cool Tools Like Open Source Group 
