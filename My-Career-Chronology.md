@@ -1,5 +1,4 @@
-### Evolution of Career
-* SYSCOM
+### SYSCOM 2013/07
 ```
 SELF, One Main Just Run (Not OOP and Data Mix with Behavior)
 SELF, Basic Encapsulation (Separate Data and Behavior)
@@ -12,7 +11,7 @@ SELF, Apply Design Pattern and OOAD
 SELF, Learn More about Try Catch Handler and Write Easy Testing Program
 NUMERIX, Learn Essential of Framework and Importance of Native Solution without Framework
 ```
-* RAYHAO
+### RAYHAO 2016/06
 ```
 RAYHAO, Choose Framework and Tool in Different Situation
 RAYHAO, Multi Character
@@ -32,7 +31,7 @@ RAYHAO, Multi Character
 RAYHAO, Thinking Deep OO Design (OOP, OOAD, Design Pattern)
 RAYHAO, Design Distribute System (Akka Http, Instant Messaging)
 ```
-* BOYA
+
 ```
 (伯牙) 更多的DB操作(SEQ 階層 JOIN VIEW STORED PROCEDURE) 
        前端操作(JQUERY REACT) 效能調教(HTTP POOL) 
@@ -61,12 +60,14 @@ RAYHAO, Design Distribute System (Akka Http, Instant Messaging)
        自己替自己解答 ?
 ```
 
-* BOYA
+### BOYA 2017/06
 ```
 BOYA, xxx
 BOYA, xxx Follow Kang to Build Team 
 SELF, Different Writing Style Just Decide by You (Pure FP Method Invoke Chain VS Java + Design Pattern)
-SELF, xxx Ask Question (5W2H)
+SELF, Ask Question
+        (5W2H)
+        xxx
 BOYA, Winter Project (Old but Classic, Nginx Tomcat Oracle)
 BOYA, Sport & Lottery Project (New Architecture with Spring Boot and Docker)
 BOYA, Learn to Write API Document with Google Document
@@ -80,7 +81,7 @@ BOYA, First Version Open Draw with Akka but not Fit K8s
 BOYA, Google Cloud Platform (GCE, GKE, GCS, GCR, TRACE & STACKDRIVER, BIG QUERY, MEMORYSTORE, PUB/SUB)
 BOYA, Considering Importance and Judge the Priority and Clarify Responsibility 
 ```
-* xTeam Studio
+* xTeam Studio 2019/03
 ```
 XTEAM, Daniel Vincent Ken and Amy Synchronize State
 XTEAM, Get All the Cool Tools Like Open Source Group 
