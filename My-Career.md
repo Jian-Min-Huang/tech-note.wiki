@@ -2,7 +2,7 @@
 * SYSCOM
 ```
 SELF, One Main Just Run (Not OOP and Data Mix with Behavior)
-SELF, Learn Basic OO (Separate Data and Behavior)
+SELF, Basic Encapsulation (Separate Data and Behavior)
 WATERLAND, Functional Object (Java Bean, DTO, VO, DAO, BO, UTIL, ...)
 WATERLAND, Basic System Environment
 APTG, Learn Config for Programming and Crontab for Schedule Trigger
@@ -14,34 +14,26 @@ NUMERIX, Learn Essential of Framework and Importance of Native Solution without 
 ```
 * RAYHAO
 ```
-
-
-(瑞豪) 學會在不同的狀況選擇適合的框架(工具)
-(瑞豪) 進階議題 SA SD 
-                 設計架構(SOA, Microservice, n-Tier)
-			  PG
-			     敏捷
-				 瀑布
-				 DevOps
-				 演算法視覺化
-				 安全性
-				 效能調教(GC)
-				 輔助工具(Postman)
-				 除錯(斷點 遠端JDPA)
-				 單元測試
-			  SE
-				 虛擬化部署
-			  QA
-				 功能測試
-			     整合測試
-				 壓力測試
-		      MIS
-				 管理後台
-			     監控告警
-			  DBA
-				 資料庫備份
-(瑞豪) 正視物件導向，使用class(OOP、資料跟行為在一起、封裝資料、善用委派)
-(瑞豪) 設計分散式系統
+RAYHAO, Choose Framework and Tool in Different Situation
+RAYHAO, Multi Character
+          SA SD PG SE QA MIS DBA
+          (SOA, Microservice, n-tier)
+          (Agile, Waterfall)
+          (DevOps)
+          (Algorithm Visualization)
+          (Security)
+          (Performance Tuning, GC)
+          (Unit Test, Postman, Functional Test, Integration Test, Pressure Test)
+          (Debug, Breakpoint, Remote Debug)
+          (Docker)
+          (Management System)
+          (Monitor, Warning)
+          (DB Backup)
+RAYHAO, Thinking Deep OO Design (OOP, OOAD, Design Pattern)
+RAYHAO, Design Distribute System (Akka Http, Instant Messaging)
+```
+* BOYA
+```
 (伯牙) 更多的DB操作(SEQ 階層 JOIN VIEW STORED PROCEDURE) 
        前端操作(JQUERY REACT) 效能調教(HTTP POOL) 
        AA模組 MyBatis(Paging) 
