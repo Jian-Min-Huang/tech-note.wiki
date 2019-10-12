@@ -104,5 +104,7 @@ XTEAM, Level 1 Oracle DBA
 XTEAM, Distribute Logging and Metrics Issue
 XTEAM, K8s and Cloud Native
 XTEAM, JCConf Yearly Conference Speaker
-XTEAM, 11th iThome Iron Man Competition 
+XTEAM, 11th iThome Iron Man Competition
+XTEAM, DevOps(IT) Deploy Environment Monitor
+XTEAM, DevOps(QA) Automated testing domain
 ```
