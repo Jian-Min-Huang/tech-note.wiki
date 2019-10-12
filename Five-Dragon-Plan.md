@@ -107,5 +107,14 @@ class PokerUtil {
 * \(DVK\) Java 本質 與 Servlet本質
 * \(DVK\) Spring 本質 與其生態系
 
-> MVC\(repository pattern\) -&gt; dto / vo / entity -&gt; JPA / myBatis -&gt; sql\(join / groupBy / primaryKey / ForeignKey / Index / Unique / Sequence / SP\) -&gt; redis -&gt; transaction / Try Catch / Finally -&gt; @autowired @resource / @Value -&gt; java8\(Optional / Lambda / Collections / Functional\)
-
+```
+MVC (repository pattern)
+dto / vo / entity 
+JPA / myBatis 
+sql(join / groupBy / primaryKey / ForeignKey / Index / Unique / Sequence / SP)
+redis
+transaction
+Try Catch / Finally
+@autowired @resource / @Value
+Java8 (Optional / Lambda / Collections / Functional)
+```
