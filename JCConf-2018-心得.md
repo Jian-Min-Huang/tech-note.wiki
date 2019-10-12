@@ -1,5 +1,3 @@
-# JCCONF 2018 心得
-
 ## Website
 
 * [https://jcconf.tw/2018/schedule-1.html](https://jcconf.tw/2018/schedule-1.html)
