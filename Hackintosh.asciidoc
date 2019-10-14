@@ -107,7 +107,7 @@ image::https://github.com/Jian-Min-Huang/tech-note/blob/master/img/MultiBeast%20
 
 * NoVPAJpeg fix jpg open
 * 重灌一定要在 Bios Boot 把上一個硬碟拿掉, 不然會禁止符號
-* 雙硬碟雙系統就分開裝但是最後用mac那顆優先就好
+* 雙硬碟雙系統就分開裝但是最後用mac那顆優先 Boot 就好
 
 === Checklist
 * [x] shutdown
