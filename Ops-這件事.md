@@ -16,4 +16,8 @@ jmeter
 pytest
 selenium
 
+efk, stackdriver
+zipkin, spring cloud sleuth
+prometheus, influxdb, grafana
+
 ci & cd
