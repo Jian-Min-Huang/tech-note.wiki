@@ -1,6 +1,6 @@
 維度
 operator
-monitor
+monitor(log,metrics,trace)
 security
 
 項目
