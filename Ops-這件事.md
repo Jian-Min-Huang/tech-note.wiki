@@ -16,6 +16,7 @@ fiddler
 jmeter
 pytest
 selenium
+appium
 
 efk, stackdriver
 zipkin, spring cloud sleuth
