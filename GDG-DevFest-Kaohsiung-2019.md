@@ -43,7 +43,7 @@ In this session, I'd like to share these few key points.
 ```
 
 # Slides
-* xxx
+* https://docs.google.com/presentation/d/1L-7JnD_0BpLtY3QlTNc44eOR-bZsBBopMlEOSVsa9zw
 
 # Images
 * xxx
