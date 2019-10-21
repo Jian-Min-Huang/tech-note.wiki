@@ -9,7 +9,7 @@
 
 # About Me
 > Vincent is a software engineer who has wide range skill set (Research, Architecture, Coding, Database, Ops., Infra.). 
-> He mainly use JVM base language (Java > Kotlin > Scala) but also like Python and Go. 
+> He mainly use JVM base languages (Java > Kotlin > Scala) but also like Python and Go. 
 > Also, He is big fan of Hackintosh, Corsair RGB products and Kakao Friends Ryan.
 
 
