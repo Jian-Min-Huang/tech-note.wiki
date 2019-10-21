@@ -14,9 +14,13 @@
 
 
 🇹🇼 http://github.jianminhuang.cc
+
 💎 http://linkedin.jianminhuang.cc
+
 🐦 http://twitter.jianminhuang.cc
+
 📔 http://note.jianminhuang.cc
+
 📧 yfr.huang@hotmail.com
 
 # Subject
@@ -39,7 +43,7 @@
 #Microservices #Kubernetes #GKE
 ```
 
-# Slide
+# Slides
 * xxx
 
 # Images
