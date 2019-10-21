@@ -38,9 +38,9 @@
 * https://docs.google.com/presentation/d/1PtIvXDpw8TGJRA1-ntcQETWLnbrfWlay5haxacoFWho
 
 # Images
-[](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_1.jpg?raw=true)
-[](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_2.jpg?raw=true)
-[](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_3.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_1.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_2.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_3.jpg?raw=true)
 
 # Youtube
 * https://www.youtube.com/?gl=TW&hl=zh-TW
