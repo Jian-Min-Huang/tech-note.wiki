@@ -34,7 +34,7 @@
 #Deployment #Docker #Kubernetes #GKE
 ```
 
-# Slide
+# Slides
 * https://docs.google.com/presentation/d/1PtIvXDpw8TGJRA1-ntcQETWLnbrfWlay5haxacoFWho
 
 # Images
