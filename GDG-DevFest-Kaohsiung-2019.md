@@ -48,5 +48,5 @@ In this session, I'd like to share these few key points.
 # Images
 * xxx
 
-# Youtube
+# YouTube
 * xxx
