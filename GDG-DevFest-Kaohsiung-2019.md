@@ -1,21 +1,25 @@
 # Home Page
-* https://jcconf.tw/2019/
+* xx
 
 # Avatar
 ![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/Avatar.jpg)
 
+# Name
+* Jian-Min Huang
+
 # About Me
-* TWJUG Slack, @Vincent Huang
-* 😎 wide range skill set backend engineer
-* 🧐 Research, Architecture, Coding, DB, Ops, Infra.
-* 👨‍💻 mainly write Java but also ❤️Scala, Kotlin and Go 🚀
-* 🇹🇼 http://github.jianminhuang.cc
-* 💎 http://linkedin.jianminhuang.cc
-* 📔 http://note.jianminhuang.cc
-* 📧 yfr.huang@hotmail.com
+```
+Vincent is a software engineer who has wide range skill set (Research, Architecture, Coding, Database, Ops., Infra.). He mainly use JVM base language (Java > Kotlin > Scala) but also like Python, C#, Go and JavaScript. Also, He is big fan of Hackintosh, Corsair RGB products and KAKAO Friend Ryan.
+
+🇹🇼 http://github.jianminhuang.cc
+💎 http://linkedin.jianminhuang.cc
+🐦 http://twitter.jianminhuang.cc
+📔 http://note.jianminhuang.cc
+📧 yfr.huang@hotmail.com
+```
 
 # Subject
-> Deploy your Application from Container to Kubernetes
+> Kubernetes and Your Microservices System
 
 # Abstract
 ```
@@ -31,16 +35,14 @@
 2. 從容器化到 K8s 的改變及影響，然後 Demo。
 3. 回顧過往，展望未來，做個總結。
 
-#Deployment #Docker #Kubernetes #GKE
+#Microservices #Kubernetes #GKE
 ```
 
 # Slide
-* https://docs.google.com/presentation/d/1PtIvXDpw8TGJRA1-ntcQETWLnbrfWlay5haxacoFWho
+* xxx
 
 # Images
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_1.jpg?raw=true)
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_2.jpg?raw=true)
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_3.jpg?raw=true)
+* xxx
 
 # Youtube
-* https://www.youtube.com/?gl=TW&hl=zh-TW
+* xxx
