@@ -29,11 +29,15 @@
 # Abstract
 ```
 In this session, I'd like to share these few key points.
-1. multi-module but share database -> split business model with separate application and database
+
+1. multi-module but share database 
+    -> split business model with separate application and database
 2. client side vs server side service discovery
-3. classic deploy on one vm -> multi-vm with reverse proxy
-     -> containerize -> cloud deployment 
-       -> kubernetes
+3. classic deploy on one vm
+     -> multi-vm with reverse proxy
+       -> containerize 
+         -> cloud deployment 
+           -> kubernetes
 
 #Microservices #Kubernetes #GKE
 ```
