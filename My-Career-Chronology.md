@@ -28,31 +28,18 @@ RAYHAO, Database Backup
 RAYHAO, Thinking Deep OO Design (OOP, OOAD, Design Pattern)
 RAYHAO, Design Distribute System (Akka Http, Instant Messaging)
 ```
-
-```
-(伯牙) 更多的DB操作(SEQ 階層 JOIN VIEW STORED PROCEDURE) 
-       前端操作(JQUERY REACT) 效能調教(HTTP POOL) 
-       AA模組 MyBatis(Paging) 
-       後端操作(Nginx Redis) 
-       架構(橫向擴展)
-       Infra(CDN, 線路) 
-       前後端合作技巧(static domain thymeleaf api init setting)
-       QA(順序 速度 步驟)
-(伯牙) 學習當主管 Build Team
-       member 有強有弱, 
-       jira, 
-       trello, 
-       wiki, 
-       issue for meeting, 
-       跨部門合作DS PM RD QA CS INFRA OP 業務 BOSS, 
-       每季的檢討
-
-```
-
 ### BOYA 2017/06
 ```
-BOYA, xxx
-BOYA, Follow Kang to Build Team 
+BOYA, More Database Related (SEQ, CONNECT BY PRIOR, JOIN, VIEW, SP)
+BOYA, Frontend (jQuery, React)
+BOYA, AA Module
+BOYA, MyBatis and Paging
+BOYA, Backend (Nginx Redis)
+BOYA, Architecture (Horizontal Expansion)
+BOYA, Infra (CDN, Route)
+BOYA, Skill for Fronend & Backend (Thymeleaf Api Init Setting)
+BOYA, QA Procedure (Order, Speed, Step)
+BOYA, Follow Kang to Build Team (Member Ability Not Same, Jira, Trello, Wiki, Issue for Meeting, cross department cooperation, Seasonly Review)
 SELF, Different Writing Style Just Decide by You (Pure FP Method Invoke Chain VS Java + Design Pattern)
 SELF, Ask Question (5W2H, Apply in Which Situation? How We Use to Solve This Situation? Pros & Cons? How to Import? Can It Improve Us? Where Is The Bottleneck? Solve It by Yourself)
 BOYA, Winter Project (Old but Classic, Nginx Tomcat Oracle)
