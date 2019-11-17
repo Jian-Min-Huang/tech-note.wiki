@@ -92,7 +92,7 @@ XTEAM, Ops Lead (Do More DevOps, SecOps, NetOps and China Network)
 XTEAM, TWJUG Monthly Meetup Speaker
 XTEAM, Move to Spring Kotlin and Learn Kotlin Skills from Leo Lin
 XTEAM, 4th Party Uniform API Project
-XTEAM, Try to Write First Reactive Function
+XTEAM, Try to Write First Reactive Programming Function
 XTEAM, Level 1 Oracle DBA
 XTEAM, Distribute Logging and Metrics Issue
 XTEAM, K8s and Cloud Native
@@ -100,4 +100,5 @@ XTEAM, JCConf Yearly Conference Speaker
 XTEAM, 11th iThome Iron Man Competition
 XTEAM, DevOps(IT) Deploy Environment Monitor
 XTEAM, DevOps(QA) Automated testing domain
+SELF, TDD (Kata, Dojo, 3A, Red Green Refactor) ATDD BDD DDD
 ```
