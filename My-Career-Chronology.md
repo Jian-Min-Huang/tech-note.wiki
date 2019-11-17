@@ -14,20 +14,17 @@ NUMERIX, Learn Essential of Framework and Importance of Native Solution without 
 ### RAYHAO 2016/06
 ```
 RAYHAO, Choose Framework and Tool in Different Situation
-RAYHAO, Multi Character
-          SA SD PG SE QA MIS DBA
-          (SOA, Microservice, n-tier)
-          (Agile, Waterfall)
-          (DevOps)
-          (Algorithm Visualization)
-          (Security)
-          (Performance Tuning, GC)
-          (Unit Test, Postman, Functional Test, Integration Test, Pressure Test)
-          (Debug, Breakpoint, Remote Debug)
-          (Docker)
-          (Management System)
-          (Monitor, Warning)
-          (DB Backup)
+RAYHAO, Multi Character (SA SD PG SE QA MIS DBA DEVOPS)
+RAYHAO, Architecture Thinking (SOA, Microservice, n-tier)
+RAYHAO, Development Type (Agile, Waterfall)
+RAYHAO, Algorithm Visualization
+RAYHAO, Performance Tuning (GC)
+RAYHAO, Many Test (Unit Test, Postman, Functional Test, Integration Test, Pressure Test)
+RAYHAO, Debug Skill (Debug, Breakpoint, Remote Debug)
+SELF, Docker
+RAYHAO, Management System
+RAYHAO, Monitor and Warning System
+RAYHAO, Database Backup
 RAYHAO, Thinking Deep OO Design (OOP, OOAD, Design Pattern)
 RAYHAO, Design Distribute System (Akka Http, Instant Messaging)
 ```
