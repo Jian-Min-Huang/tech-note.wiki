@@ -46,25 +46,15 @@ RAYHAO, Design Distribute System (Akka Http, Instant Messaging)
        issue for meeting, 
        跨部門合作DS PM RD QA CS INFRA OP 業務 BOSS, 
        每季的檢討
-(自學) 問問題 
-       What Why How 
-       這個東西用在什麼情境? 
-       一個情境通常怎麼解? 
-       Pros & Cons ? 
-       如何導入它 ? 
-       問自己能不能更好 ? 
-       效能瓶頸在哪 ? 
-       自己替自己解答 ?
+
 ```
 
 ### BOYA 2017/06
 ```
 BOYA, xxx
-BOYA, xxx Follow Kang to Build Team 
+BOYA, Follow Kang to Build Team 
 SELF, Different Writing Style Just Decide by You (Pure FP Method Invoke Chain VS Java + Design Pattern)
-SELF, Ask Question
-        (5W2H)
-        xxx
+SELF, Ask Question (5W2H, Apply in Which Situation? How We Use to Solve This Situation? Pros & Cons? How to Import? Can It Improve Us? Where Is The Bottleneck? Solve It by Yourself)
 BOYA, Winter Project (Old but Classic, Nginx Tomcat Oracle)
 BOYA, Sport & Lottery Project (New Architecture with Spring Boot and Docker)
 BOYA, Learn to Write API Document with Google Document
