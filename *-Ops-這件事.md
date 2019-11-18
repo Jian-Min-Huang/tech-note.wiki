@@ -23,3 +23,5 @@ zipkin, spring cloud sleuth
 prometheus, influxdb, grafana
 
 ci & cd
+
+ansible, terraform, helm, ziplin & jaeger, apm
