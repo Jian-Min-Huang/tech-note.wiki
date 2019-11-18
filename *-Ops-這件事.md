@@ -24,4 +24,4 @@ prometheus, influxdb, grafana
 
 ci & cd
 
-ansible, terraform, helm, ziplin & jaeger, apm
+ansible, terraform, helm, zipkin & jaeger, apm
