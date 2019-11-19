@@ -1,12 +1,14 @@
-維度
-operator
-monitor(log,metrics,trace)
-security
+# first dimension
+* operate (rolling, control, backup)
+* monitor (log, metrics, trace)
+* business health check
+* security
 
-項目
-database
-k8s or service provider
-application
+# Item
+* database
+* service
+* k8s or service provider
+* application
 
 ut
 ...
