@@ -6,24 +6,21 @@
 
 # Item
 * database
-* service
+* 3rd party service
 * k8s or service provider
 * application
 
-ut
-...
-postman
-wireshark
-fiddler
-jmeter
-pytest
-selenium
-appium
+# QA
+* tool (postman, fiddler, jmeter)
+* language & framework (pytest, selenium, appnium, bdd)
 
+# Security
+* tool (wireshark)
+
+```
 efk, stackdriver
 zipkin, spring cloud sleuth
 prometheus, influxdb, grafana
 
-ci & cd
-
 ansible, terraform, helm, zipkin & jaeger, apm
+```
