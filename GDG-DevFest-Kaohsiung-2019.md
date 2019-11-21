@@ -1,5 +1,5 @@
 # Home Page
-* https://gdg-kaohsiung.kktix.cc/events/devfest-kaohsiung-2019
+* https://devfest-tw.appspot.com/kaohsiung
 
 # Avatar
 ![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/Avatar.jpg)
@@ -43,7 +43,7 @@ In this session, I'd like to share these few key points.
 ```
 
 # Slides
-* https://docs.google.com/presentation/d/1fvGGNiT8N1b5BNw-VUhKABK868c7jkuMMEhzcjsrLQ8
+* https://docs.google.com/presentation/d/1BFu5rNiIRtG3b5T3AuPtwSAhgMAvhOg8JlzZMgVtIF8
 
 # Images
 * xxx
