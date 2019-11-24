@@ -74,5 +74,5 @@ XTEAM, JCConf Yearly Conference Speaker
 XTEAM, 11th iThome Iron Man Competition
 XTEAM, DevOps(IT) Deploy Environment Monitor
 XTEAM, DevOps(QA) Automated testing domain
-SELF, TDD (Kata, Dojo, 3A, Red Green Refactor) ATDD BDD DDD
+SELF, TDD (Kata, Dojo, Test 3A, Red Green Refactor) ATDD BDD DDD
 ```
