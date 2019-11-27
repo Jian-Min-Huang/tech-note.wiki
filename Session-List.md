@@ -1,1 +1,1 @@
-* 2019/11/29 [GOTO 2018 / Making Microservices Micro with Istio and Kubernetes / Ray Tsang](https://www.youtube.com/watch?v=goLDtMKrzwE)
+* 2019/12/01 [GOTO 2018 / Making Microservices Micro with Istio and Kubernetes / Ray Tsang](https://www.youtube.com/watch?v=goLDtMKrzwE)
