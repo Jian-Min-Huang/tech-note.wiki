@@ -43,4 +43,4 @@
 ![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_3.jpg?raw=true)
 
 # YouTube
-* https://www.youtube.com/?gl=TW&hl=zh-TW
+* https://www.youtube.com/watch?v=1gC7UY_IFec&list=PLEhSHDVBMPO0tEGPkIflgf1Cmvo4fsXrV&index=12&t=0s
