@@ -1,9 +1,15 @@
+* Cloud Edge Summit, May 15 2019
+  * https://cloudsummit.ithome.com.tw/index.html
 * LaravelConf, Jul 13 2019
   * https://laravelconf.tw/
 * Ruby Conf, Jul 26-27 2019
   * https://2019.rubyconf.tw/
 * COSCUP, Aug 17-18 2019
   * https://coscup.org/2019/
+* ModernWeb, Aug 28-29 2019
+  * https://modernweb.tw/
+* Kubernetes Summit, Sep 11 2019
+  * https://summit.ithome.com.tw/kubernetes/
 * PyCon, Sep 20-22 2019
   * https://tw.pycon.org/2019/zh-hant/
 * JCConf, Oct 4 2019
