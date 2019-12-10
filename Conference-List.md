@@ -1,4 +1,9 @@
 * Global
+  * goto;
+  * Devoxx
+  * SpringOne Platform
+  * Oracle Code One
+  * GeeCON
 * Local
   * Cloud Edge Summit, May 15 2019
     * https://cloudsummit.ithome.com.tw/index.html
