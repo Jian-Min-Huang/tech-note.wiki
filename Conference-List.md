@@ -26,6 +26,8 @@
     * https://jcconf.tw/2019/
   * DevOpsDay Taipei, Oct 16-18 2019
     * https://devopsdays.tw/
+  * MOPCON, Oct 19-20 2019
+    * https://mopcon.org/2019/
   * JSDC, Oct 26 2019
     * https://2019.jsdc.tw/
   * .NET Conf, Nov 9-10 2019
