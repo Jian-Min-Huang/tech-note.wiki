@@ -16,6 +16,8 @@
     * https://2019.rubyconf.tw/
   * COSCUP, Aug 17-18 2019
     * https://coscup.org/2019/
+  * HITCON, Aug 19-22 2019
+    * https://hitcon.org/2019
   * ModernWeb, Aug 28-29 2019
     * https://modernweb.tw/
   * Kubernetes Summit, Sep 11 2019
