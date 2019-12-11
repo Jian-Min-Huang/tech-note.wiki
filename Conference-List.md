@@ -20,6 +20,8 @@
     * https://hitcon.org/2019
   * ModernWeb, Aug 28-29 2019
     * https://modernweb.tw/
+  * DataCon. TW, Sep 6 2019
+    * http://2019.datacon.tw/
   * Kubernetes Summit, Sep 11 2019
     * https://summit.ithome.com.tw/kubernetes/
   * PyCon, Sep 20-22 2019
