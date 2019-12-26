@@ -78,6 +78,7 @@ SELF, TDD (Kata, Dojo, Test 3A, Red Green Refactor) ATDD BDD DDD
 ```
 ### Funpodium 2019/12
 ```
-Funpodium, be the System Architect who only plan but not execute command
+Funpodium, be the System Architect who only plan and provide solution but not execute command
 Funpodium, Agile Lean Kanban XP DevOps
+Funpodium, minikube, k3d, Makefile
 ```
