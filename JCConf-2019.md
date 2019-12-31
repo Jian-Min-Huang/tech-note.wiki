@@ -2,7 +2,7 @@
 * https://jcconf.tw/2019/
 
 # Avatar
-![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/Avatar.jpg)
+![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Avatar.jpg)
 
 # About Me
 * TWJUG Slack, @Vincent Huang
@@ -38,9 +38,9 @@
 * https://docs.google.com/presentation/d/1PtIvXDpw8TGJRA1-ntcQETWLnbrfWlay5haxacoFWho
 
 # Images
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_1.jpg?raw=true)
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_2.jpg?raw=true)
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/jcconf2019_3.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/jcconf2019_1.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/jcconf2019_2.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/jcconf2019_3.jpg?raw=true)
 
 # YouTube
 * https://www.youtube.com/watch?v=1gC7UY_IFec&list=PLEhSHDVBMPO0tEGPkIflgf1Cmvo4fsXrV&index=12&t=0s
