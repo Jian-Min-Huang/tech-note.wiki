@@ -1,1 +1,1 @@
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/Wanaka%20Tree.jpg)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Wanaka%20Tree.jpg)
