@@ -2,7 +2,7 @@
 * https://devfest-tw.appspot.com/kaohsiung
 
 # Avatar
-![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/img/Avatar.jpg)
+![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Avatar.jpg)
 
 # Name
 * Jian-Min Huang
