@@ -82,4 +82,6 @@ Funpodium, be the System Architect who only plan and provide solution but not ex
 Funpodium, Agile Lean Kanban XP DevOps
 Funpodium, Spring Cloud -> k8s, Makefile, Deeply Monitor
 Funpodium, Not only design grant things but also take care the little detail (like log format)
+Funpodium, The weak part of your system is the limit.
+Funpodium, https://github.com/Jian-Min-Huang/k8s-sample-2020
 ```
