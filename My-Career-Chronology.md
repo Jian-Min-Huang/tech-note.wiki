@@ -80,7 +80,7 @@ SELF, TDD (Kata, Dojo, Test 3A, Red Green Refactor) ATDD BDD DDD
 ```
 Funpodium, be the System Architect who only plan and provide solution but not execute command
 Funpodium, Agile Lean Kanban XP DevOps
-Funpodium, Spring Cloud -> k8s, Makefile, Deeply Monitor
+Funpodium, Spring Cloud -> k8s, Makefile, Deeply Monitor (Elastic vs Prometheus)
 Funpodium, Not only design grant things but also take care the little detail (like log format)
 Funpodium, The weak part of your system is the limit.
 Funpodium, https://github.com/Jian-Min-Huang/k8s-sample-2020
