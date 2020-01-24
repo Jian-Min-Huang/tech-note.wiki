@@ -5,11 +5,14 @@
   * Oracle Code One
   * GeeCON
   * DevOpsDays
+  * QCon
 * Local
   * Cloud Edge Summit, May 15 2019
     * https://cloudsummit.ithome.com.tw/index.html
   * Agile Summit, May 16-17 2019
     * https://summit.ithome.com.tw/agile/
+  * AWS Summit, Jun 12-13 2019
+    * https://aws.amazon.com/tw/summits/taipei/
   * LaravelConf, Jul 13 2019
     * https://laravelconf.tw/
   * Ruby Conf, Jul 26-27 2019
