@@ -46,7 +46,9 @@ In this session, I'd like to share these few key points.
 * https://docs.google.com/presentation/d/1BFu5rNiIRtG3b5T3AuPtwSAhgMAvhOg8JlzZMgVtIF8
 
 # Images
-* xxx
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/GDG%20DevFest%20Kaohsiung%202019_1.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/GDG%20DevFest%20Kaohsiung%202019_2.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/GDG%20DevFest%20Kaohsiung%202019_3.jpg?raw=true)
 
 # YouTube
 * https://www.youtube.com/watch?v=qecVlXljxpk
