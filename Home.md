@@ -1,1 +1,1 @@
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Huang%20Jian-Min's%20Career.png?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Jian-Min%20Huang's%20Career.png?raw=true)
