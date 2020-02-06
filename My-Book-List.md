@@ -12,7 +12,7 @@
 * DevOps 和自动化运维实践
 * Effective DevOps
 * DevOps 三十六計
-* ?網站可靠度工程
+* ?
 
 # Architecture
 * 持續 API 管理
@@ -32,3 +32,5 @@
 # Wishlist
 * 构建高可用Linux服务器
 * 跟老男孩学Linux运维：Web集群实战
+* 網站可靠度工程
+* Effective Debugging 
