@@ -12,7 +12,6 @@
 * DevOps 和自动化运维实践
 * Effective DevOps
 * DevOps 三十六計
-* ?
 
 # Architecture
 * 持續 API 管理
