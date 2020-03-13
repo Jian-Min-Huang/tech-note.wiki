@@ -19,11 +19,13 @@ Also, He is big fan of 🍎Hackintosh, 🌈Corsair RGB products and 💕KAKAO FR
 ```
 
 # Subject
-> Full Stack Testing base on Python, Selenium and Appium
+> Full Stack Testing Base on Python, Selenium and Appium
 
 # Abstract
 ```
-In
+DevOps
+API Testing and End-to-End Testing
+BDD, Regression and Business Health Check
 ```
 
 # Slides
