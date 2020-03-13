@@ -37,6 +37,9 @@
 # Slides
 * https://docs.google.com/presentation/d/1PtIvXDpw8TGJRA1-ntcQETWLnbrfWlay5haxacoFWho
 
+# Sample Project
+* https://github.com/Jian-Min-Huang/jcconf-2019-sample
+
 # Images
 ![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/jcconf2019_1.jpg?raw=true)
 ![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/jcconf2019_2.jpg?raw=true)
