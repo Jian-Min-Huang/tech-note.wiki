@@ -1,0 +1,49 @@
+# Home Page
+* h
+
+# Avatar
+![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Avatar.jpg)
+
+# Name
+* Jian-Min Huang
+
+# About Me
+```
+https://jianminhuang.cc
+
+Vincent is a software engineer 👨‍💻 who has wide range skill set 🧰 (Research, Architecture, Coding, Database, Agile, DevOps, Testing, Infrastructure).
+
+He mainly use JVM languages (Java > Kotlin > Scala) but also like Python, Node.js with TypeScript and Go 😍.
+
+Also, He is big fan of 🍎Hackintosh, 🌈Corsair RGB products and 💕KAKAO FRIENDS Ryan Lion.
+```
+
+# Subject
+> Kubernetes and Your Microservices System
+
+# Abstract
+```
+In this session, I'd like to share these few key points.
+
+1. multi-module but share database 
+    -> split business model with separate application and database
+2. client side vs server side service discovery
+3. classic deploy on one vm
+     -> multi-vm with reverse proxy
+       -> containerize 
+         -> cloud deployment 
+           -> kubernetes
+
+#Microservices #Kubernetes #GKE
+```
+
+# Slides
+* https://docs.google.com/presentation/d/1BFu5rNiIRtG3b5T3AuPtwSAhgMAvhOg8JlzZMgVtIF8
+
+# Images
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/GDG%20DevFest%20Kaohsiung%202019_1.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/GDG%20DevFest%20Kaohsiung%202019_2.jpg?raw=true)
+![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/GDG%20DevFest%20Kaohsiung%202019_3.jpg?raw=true)
+
+# YouTube
+* https://www.youtube.com/watch?v=qecVlXljxpk
