@@ -19,31 +19,15 @@ Also, He is big fan of 🍎Hackintosh, 🌈Corsair RGB products and 💕KAKAO FR
 ```
 
 # Subject
-> Kubernetes and Your Microservices System
+> Full Stack Testing base on Python, Selenium and Appium
 
 # Abstract
 ```
-In this session, I'd like to share these few key points.
-
-1. multi-module but share database 
-    -> split business model with separate application and database
-2. client side vs server side service discovery
-3. classic deploy on one vm
-     -> multi-vm with reverse proxy
-       -> containerize 
-         -> cloud deployment 
-           -> kubernetes
-
-#Microservices #Kubernetes #GKE
+In
 ```
 
 # Slides
-* https://docs.google.com/presentation/d/1BFu5rNiIRtG3b5T3AuPtwSAhgMAvhOg8JlzZMgVtIF8
+* https://hackmd.io/@m_DutsiYQdSG0m1spz8yIQ/SyDTR6wBU#/
 
-# Images
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/GDG%20DevFest%20Kaohsiung%202019_1.jpg?raw=true)
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/GDG%20DevFest%20Kaohsiung%202019_2.jpg?raw=true)
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/GDG%20DevFest%20Kaohsiung%202019_3.jpg?raw=true)
-
-# YouTube
-* https://www.youtube.com/watch?v=qecVlXljxpk
+# Sample Project
+* https://github.com/CommonMarvel/full-stack-testing-starter
