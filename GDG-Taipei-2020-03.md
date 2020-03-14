@@ -1,8 +1,5 @@
 # Home Page
-* h
-
-# Avatar
-![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Avatar.jpg)
+* TBD
 
 # Name
 * Jian-Min Huang
@@ -23,9 +20,10 @@ Also, He is big fan of 🍎Hackintosh, 🌈Corsair RGB products and 💕KAKAO FR
 
 # Abstract
 ```
-DevOps
-API Testing and End-to-End Testing
-BDD, Regression and Business Health Check
+DevOps 最近是十分火紅的關鍵詞，影響的面向又廣又深，今天我想以自動化測試這個面向來切入。
+以類型來分，簡略地可分 自動化API測試 和 自動化端對端測試。
+以實戰面來說，想延伸 BDD (ATDD), 迴歸測試 和 業務邏輯檢測。
+這個議程會搭配一個 GitHub專案 (https://github.com/CommonMarvel/full-stack-testing-starter)，提供一個開箱即用的測試架構。
 ```
 
 # Slides
