@@ -1,5 +1,5 @@
 # Home Page
-* https://
+* https://www.meetup.com/GDGTaipei/events/269496167
 * https://twjug.kktix.cc/events/twjug-lite-11
 
 # Name
