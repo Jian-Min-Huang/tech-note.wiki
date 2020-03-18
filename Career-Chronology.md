@@ -85,4 +85,6 @@ Funpodium, Not only design giant things but also take care the little detail (li
 Funpodium, The weak part of your system is the limit.
 Funpodium, https://github.com/Jian-Min-Huang/k8s-sample-2020
 Funpodium, Learn some principle (like lean) to identify the direction of many things
+Funpodium, e2e testing
+Funpodium, Rb88 kubernetes and tuning
 ```
