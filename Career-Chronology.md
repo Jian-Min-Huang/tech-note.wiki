@@ -87,4 +87,5 @@ Funpodium, https://github.com/Jian-Min-Huang/k8s-sample-2020
 Funpodium, Learn some principle (like lean) to identify the direction of many things
 Funpodium, e2e testing
 Funpodium, Rb88 kubernetes and tuning
+Funpodium, 5 dragon again
 ```
