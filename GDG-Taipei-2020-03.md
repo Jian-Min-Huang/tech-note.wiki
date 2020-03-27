@@ -29,6 +29,7 @@ Also, He is big fan of 🍎Hackintosh, 🌈Corsair RGB products and 💕KAKAO FR
 
 # Slides
 * https://hackmd.io/@m_DutsiYQdSG0m1spz8yIQ/SyDTR6wBU#/
+* https://slides.com/yfr984/full-stack-testing-starter
 
 # Sample Project
 * https://github.com/CommonMarvel/full-stack-testing-starter
