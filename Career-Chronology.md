@@ -76,16 +76,18 @@ XTEAM, DevOps(IT) Deploy Environment Monitor
 XTEAM, DevOps(QA) Automated testing domain
 SELF, TDD (Kata, Dojo, Test 3A, Red Green Refactor) ATDD BDD DDD
 ```
-### Funpodium 2019/12
+### FunPodium 2019/12
 ```
-Funpodium, be the System Architect who only plan and provide solution but not execute command
-Funpodium, Agile Lean Kanban XP DevOps
-Funpodium, Spring Cloud -> k8s, Makefile, Deeply Monitor (Elastic vs Prometheus)
-Funpodium, Not only design giant things but also take care the little detail (like log format)
-Funpodium, The weak part of your system is the limit.
-Funpodium, https://github.com/Jian-Min-Huang/k8s-sample-2020
-Funpodium, Learn some principle (like lean) to identify the direction of many things
-Funpodium, e2e testing
-Funpodium, Rb88 kubernetes and tuning
-Funpodium, 5 dragon again
+FunPodium, be the System Architect who only plan and provide solution but not execute command
+FunPodium, Agile Lean Kanban XP DevOps
+FunPodium, Spring Cloud -> k8s, Makefile, Deeply Monitor (Elastic vs Prometheus)
+FunPodium, Not only design giant things but also take care the little detail (like log format)
+FunPodium, The weak part of your system is the limit.
+FunPodium, https://github.com/Jian-Min-Huang/k8s-sample-2020
+FunPodium, Learn some principle (like lean) to identify the direction of many things
+FunPodium, e2e testing
+FunPodium, Rb88 kubernetes and tuning
+FunPodium, 5 dragon plan again
+FunPodium, Health Dashboard (Prometheus Alert-Manager Grafana)
+FunPodium, Terraform + Ansible (Terraform for Resource Management, Ansible for Configuration Management)
 ```
