@@ -91,4 +91,5 @@ FunPodium, 5 dragon plan again
 FunPodium, Health Dashboard (Prometheus Alert-Manager Grafana)
 FunPodium, Terraform + Ansible (Terraform for Resource Management, Ansible for Configuration Management)
 FunPodium, TDD BDD (ATDD)
+FunPodium, DevOps Outsourcing
 ```
