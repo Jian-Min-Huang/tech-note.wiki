@@ -84,6 +84,7 @@ FunPodium, Spring Cloud -> k8s, Makefile, Deeply Monitor (Elastic vs Prometheus)
 FunPodium, Not only design giant things but also take care the little detail (like log format)
 FunPodium, The weak part of your system is the limit.
 FunPodium, https://github.com/Jian-Min-Huang/k8s-sample-2020
+FunPodium, Betway-Sport-Derivco
 FunPodium, Learn some principle (like lean) to identify the direction of many things
 FunPodium, e2e testing
 FunPodium, Rb88 kubernetes and tuning
@@ -92,4 +93,5 @@ FunPodium, Health Dashboard (Prometheus Alert-Manager Grafana)
 FunPodium, Terraform + Ansible (Terraform for Resource Management, Ansible for Configuration Management)
 FunPodium, TDD BDD (ATDD)
 FunPodium, DevOps Outsourcing
+FunPodium, Alipay kubernetes
 ```
