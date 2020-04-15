@@ -94,4 +94,5 @@ FunPodium, Terraform + Ansible (Terraform for Resource Management, Ansible for C
 FunPodium, TDD BDD (ATDD)
 FunPodium, DevOps Outsourcing
 FunPodium, Alipay kubernetes
+FunPodium, Not only bash but also Python
 ```
