@@ -82,7 +82,8 @@ FunPodium, be the System Architect who only plan and provide solution but not ex
 FunPodium, Agile Lean Kanban XP DevOps
 FunPodium, Spring Cloud -> k8s, Makefile, Deeply Monitor (Elastic vs Prometheus)
 FunPodium, Not only design giant things but also take care the little detail (like log format)
-FunPodium, The weak part of your system is the limit.
+FunPodium, The weak part of your system is the limit
+FunPodium, Comprehensive Monitor Plan
 FunPodium, https://github.com/Jian-Min-Huang/k8s-sample-2020
 FunPodium, Betway-Sport-Derivco
 FunPodium, Learn some principle (like lean) to identify the direction of many things
@@ -94,5 +95,5 @@ FunPodium, Terraform + Ansible (Terraform for Resource Management, Ansible for C
 FunPodium, TDD BDD (ATDD)
 FunPodium, DevOps Outsourcing
 FunPodium, Alipay kubernetes
-FunPodium, Not only bash but also Python
+FunPodium, Not only bash but also Python (Data-Migration-Plug and Verification)
 ```
