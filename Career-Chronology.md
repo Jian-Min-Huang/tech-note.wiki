@@ -96,4 +96,5 @@ FunPodium, TDD BDD (ATDD)
 FunPodium, DevOps Outsourcing
 FunPodium, Alipay kubernetes
 FunPodium, Not only bash but also Python (Data-Migration-Plug and Verification)
+FunPodium, The boss want to see ETA and Schedule
 ```
