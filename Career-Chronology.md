@@ -97,4 +97,6 @@ FunPodium, DevOps Outsourcing
 FunPodium, Alipay kubernetes
 FunPodium, Not only bash but also Python (Data-Migration-Plug and Verification)
 FunPodium, The boss want to see ETA and Schedule
+FunPodium, Thread (Nearly Core) * Req/s = TPS
+FunPodium, JMeter in Kubernetes
 ```
