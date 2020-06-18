@@ -100,4 +100,5 @@ FunPodium, The boss want to see ETA and Schedule
 FunPodium, Thread (Nearly Core) * Req/s = TPS
 FunPodium, JMeter in Kubernetes
 FunPodium, Primary Site, Backup Site, Disaster Recovery Site
+FunPodium, GitOps Auto Canary
 ```
