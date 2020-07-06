@@ -41,9 +41,3 @@
 
 # Slides
 * https://docs.google.com/presentation/d/1sjgZOPyuXML72YTnpivQ-2dgHomgH7vkeN1au77iCu4
-
-# Images
-* xxx
-
-# YouTube
-* xxx
