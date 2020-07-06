@@ -16,6 +16,9 @@
 # Slides
 * h
 
+# Sample Project
+* https://github.com/Jian-Min-Huang/k8s-sample-2020
+
 # Images
 
 # YouTube
