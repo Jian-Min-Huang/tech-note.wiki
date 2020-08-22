@@ -24,7 +24,7 @@ aa
 * https://github.
 
 # Images
-![](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/jcconf2019_1.jpg?raw=true)
+![](https://github)
 
 # YouTube
 * https://www.youtube.com
