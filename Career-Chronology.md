@@ -102,4 +102,6 @@ FunPodium, JMeter in Kubernetes
 FunPodium, Primary Site, Backup Site, Disaster Recovery Site
 FunPodium, GitOps Auto Canary
 FunPodium, Time Zone Problem, Deep Spring TX, Data and Logic Flow
+FunPodium, Spring Boot Kotlin
+FunPodium, Cucumber + TDD a Spring sample
 ```
