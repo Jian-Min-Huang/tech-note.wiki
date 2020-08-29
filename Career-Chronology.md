@@ -104,4 +104,5 @@ FunPodium, GitOps Auto Canary
 FunPodium, Time Zone Problem, Deep Spring TX, Data and Logic Flow
 FunPodium, Spring Boot Kotlin
 FunPodium, Cucumber + TDD a Spring sample
+FunPodium, TestRestTemplate, MockMvc, Mockito (3 type test of Spring)
 ```
