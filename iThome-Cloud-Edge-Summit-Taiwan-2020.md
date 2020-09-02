@@ -17,7 +17,7 @@
 > Porting Spring Cloud Application to Kubernetes
 
 # Abstract
-> Netflix 解決方案是一個成功的微服務架構範例，並且對目前台灣業界主流採用的 Spring Cloud 影響深遠。而近幾年 Kubernetes 發展迅速，輔以 Service Mesh 的幫襯，它們也被認為是下一代的微服務架構。在這個議程中主要想要分享從 Spring Cloud 轉換到 Kubernetes 上的一些經驗與技術選型心得。
+> Netflix solution was as known as a successful Microservice architecture and impacted Spring Cloud solution which has been generally adopted in Taiwan's companies. For the past few years, Container and Kubernetes was very popular and grew up fast. Now, a next generation Microservice architecture on Kubernetes has come. In this session, I'll introduce Service Mesh and share the experience from porting Spring Cloud Application to Kubernetes.
 
 # Slides
 * https://docs.google.com/presentation/d/1eaz-S01QNJWUjXlNBhAmNP8lTP5-lKqBEJ1ffekLMO0
