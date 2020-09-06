@@ -2,8 +2,8 @@
 ## 2020
 * [GDG Taipei 2020 03](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-Taipei-2020-03)
 * [iThome Cloud Edge Summit Taiwan 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Cloud-Edge-Summit-Taiwan-2020)
-* [Kubernetes Summit 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/Kubernetes-Summit-2020)
-* [Modern Web 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/Modern-Web-2020)
+* [iThome Kubernetes Summit 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Kubernetes-Summit-2020)
+* [iThome Modern Web 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Modern-Web-2020)
 * [MOPCON 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/MOPCON-2020)
 ## 2019
 * [TWJUG 2019 04](https://github.com/Jian-Min-Huang/tech-note/wiki/TWJUG-2019-04)
