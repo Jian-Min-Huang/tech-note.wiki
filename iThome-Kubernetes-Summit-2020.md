@@ -5,19 +5,31 @@
 ![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Avatar.jpg)
 
 # About Me
-> Vincent is a software engineer 👨‍💻 who has wide range skill set 🧰 (Research, Architecture, Coding, Database, Agile, DevOps, Testing, Infrastructure). He mainly use JVM languages (Java > Kotlin > Scala) but also like Python, Node.js with TypeScript and Go 😍. https://jianminhuang.cc
+```
+💎 https://jianminhuang.cc 🙋 You can find me via my personal page
+😎 Wide Range Skill Set Software Engineer
+🧰 Research, Architecture, Coding, DB, Agile, Ops, Testing, Infra.
+👨‍💻 Mainly use JVM Languages (Java > Kotlin > Scala) but also ❤️ Python, Node.js and Go 🚀
+🍀 Big fan of 🍎 Hackintosh, 🌈 Corsair RGB products, 💞 Ryan in KAKAO FRIENDS and ⌨️ Mechanical Keyboard
+```
 
 # Subject
-> 淺談 Spring Cloud Application 轉換至 Kubernetes 的心得
+> 持續交付與雲原生架構 Continuous Delivery with Cloud Native Architecture
 
 # Abstract
-> Netflix 解決方案是一個成功的微服務架構範例，並且對目前台灣業界主流採用的 Spring Cloud 影響深遠。而近幾年 Kubernetes 發展迅速，輔以 Service Mesh 的幫襯，它們也被認為是下一代的微服務架構。在這個議程中主要想要分享從 Spring Cloud 轉換到 Kubernetes 上的一些經驗與技術選型心得。
+```
+#Cloud Native
+#Infrastructure as Code
+#Continuous Delivery
+#GitOps
+
+以公司內部實戰的部署架構為例，分享在雲原生生態系中，同時利用基礎設施即代碼與GitOps的概念來完成一個持續交付的過程。
+首先會先以簡單介紹過去大家習慣的持續集成與交付的流水線，再導向這個部署架構的設計理念與兩者的比較。
+實戰上會用到的技術關鍵字有Kubernetes，Terraform，Helm，ArgoCD。
+```
 
 # Slides
-* h
-
-# Sample Project
-* https://github.com/Jian-Min-Huang/k8s-sample-2020
+* https://docs.google.com/presentation/d/1bRqx27W5e6RA_4H9-ErrlzW0NwgZtmxH25apsxP85VQ
 
 # Images
 
