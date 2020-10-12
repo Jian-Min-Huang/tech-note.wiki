@@ -1,4 +1,4 @@
-# My Public Speaking
+# Public Speaking
 ## 2020
 * [GDG Taipei 2020 03](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-Taipei-2020-03)
 * [iThome Cloud Edge Summit Taiwan 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Cloud-Edge-Summit-Taiwan-2020)
