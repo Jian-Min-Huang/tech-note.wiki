@@ -32,7 +32,3 @@
 * https://docs.google.com/presentation/d/1bRqx27W5e6RA_4H9-ErrlzW0NwgZtmxH25apsxP85VQ
 
 # Images
-
-# YouTube
-
-# Related Post
