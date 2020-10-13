@@ -32,3 +32,5 @@
 * https://docs.google.com/presentation/d/1bRqx27W5e6RA_4H9-ErrlzW0NwgZtmxH25apsxP85VQ
 
 # Images
+![](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/Kubernetes%20Summit%202020%201.jpg)
+![](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/Kubernetes%20Summit%202020%202.jpg)
