@@ -7,13 +7,13 @@
 
 # About Me
 ```
-https://jianminhuang.cc
+# Hi there 👋 , I'm Vincent Huang
 
-Vincent is a software engineer 👨‍💻 who has wide range skill set 🧰 (Research, Architecture, Coding, Database, Agile, DevOps, Testing, Infrastructure).
-
-He mainly use JVM languages (Java > Kotlin > Scala) but also like Python, Node.js with TypeScript and Go 😍.
-
-Also, He is big fan of 🍎Hackintosh, 🌈Corsair RGB products and 💕KAKAO FRIENDS Ryan Lion.
+- 💎 https://jianminhuang.cc 🙋 You can find me via my personal page
+- 👨‍💻 Coder, 🎤 Speaker, 👨‍🏫 Mentor and 🚀 Leader
+- 🧰 Research, Architecture, Coding, Database, Agile, DevOps, Testing, Infrastructure
+- ♠️ Mainly use JVM Languages (Java > Kotlin > Scala) but also ❤️ Python, Node.js and Go
+- 🍀 Big fan of 🍎 Hackintosh, 🌈 Corsair RGB products, 💞 Ryan in KAKAO FRIENDS and ⌨️ Mechnical Keyboard 
 ```
 
 # Subject
