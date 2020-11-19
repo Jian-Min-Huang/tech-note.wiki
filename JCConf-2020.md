@@ -16,7 +16,10 @@
 
 # Abstract
 ```
-Netflix solution was as known as a successful Microservice architecture and impacted Spring Cloud solution which has been generally adopted in Taiwan's companies. For the past few years, Container and Kubernetes was very popular and grew up fast. Now, a next generation Microservice architecture on Kubernetes has come. In this session, I'll introduce Service Mesh and share the experience from porting Spring Cloud Application to Kubernetes.
+Netflix solution was as known as a successful Microservice architecture and impacted Spring Cloud solution which has been generally adopted in Taiwan's companies. 
+For the past few years, Container and Kubernetes was very popular and grew up fast. 
+Now, a next generation Microservice architecture on Kubernetes has come. 
+In this session, I'll introduce Service Mesh and share the experience from porting Spring Cloud Application to Kubernetes.
 ```
 
 # Slides
