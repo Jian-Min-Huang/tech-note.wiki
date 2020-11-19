@@ -33,6 +33,3 @@ In this session, I'll introduce Service Mesh and share the experience from porti
 
 # YouTube
 * https://www.youtube.com
-
-# Related Post
-* https//aaa
