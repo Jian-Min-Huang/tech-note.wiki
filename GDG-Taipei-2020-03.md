@@ -2,9 +2,6 @@
 * https://www.meetup.com/GDGTaipei/events/269496167
 * https://twjug.kktix.cc/events/twjug-lite-11
 
-# Name
-* Jian-Min Huang
-
 # About Me
 - 💎 https://jianminhuang.cc 🙋 You can find me via my personal page
 - 👨‍💻 Coder, 🎤 Speaker, 👨‍🏫 Mentor and 🚀 Leader
