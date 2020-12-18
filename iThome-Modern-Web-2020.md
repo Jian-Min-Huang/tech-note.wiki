@@ -32,7 +32,7 @@ Keyword: Docker, Kubernetes, Service Mesh, IaC, Terraform
 * https://docs.google.com/presentation/d/1YuhInsd_8ekxB6a3QXOVXN0-2sciuGmLMZkiX-98w9A
 
 # Images
-* https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/ModernWeb.jpg
+* ![](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/ModernWeb.jpg)
 
 # YouTube
 * 1
