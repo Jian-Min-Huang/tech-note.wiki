@@ -88,7 +88,7 @@ FunPodium, https://github.com/Jian-Min-Huang/k8s-sample-2020
 FunPodium, Betway-Sport-Derivco
 FunPodium, Learn some principle (like lean) to identify the direction of many things
 FunPodium, e2e testing
-FunPodium, Rb88 kubernetes and tuning
+FunPodium, Rb88 kubernetes and tuning (OKHttp, VM Resource)
 FunPodium, 5 dragon plan again
 FunPodium, Health Dashboard (Prometheus Alert-Manager Grafana)
 FunPodium, Terraform + Ansible (Terraform for Resource Management, Ansible for Configuration Management)
