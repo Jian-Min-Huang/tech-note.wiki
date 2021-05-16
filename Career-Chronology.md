@@ -110,4 +110,6 @@ FunPodium, K8s, Multi Cloud, WebFlux, Kotlin Spring
 FunPodium, Testing in Production
 FunPodium, Rancher and RMS Service, Running TDD on Project
 FunPodium, 3rd Generation Architecture (Ansible)
+FunPodium, 91 & Fred Course
+FunPodium, GDE of Kotlin
 ```
