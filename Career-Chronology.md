@@ -111,5 +111,6 @@ FunPodium, Testing in Production
 FunPodium, Rancher and RMS Service, Running TDD on Project
 FunPodium, 3rd Generation Architecture (Ansible)
 FunPodium, 91 & Fred Course
+SELF, 商業思維學院
 FunPodium, GDE of Kotlin
 ```
