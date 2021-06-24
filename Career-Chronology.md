@@ -113,4 +113,6 @@ FunPodium, 3rd Generation Architecture (Ansible)
 FunPodium, 91 & Fred Course
 SELF, 商業思維學院
 FunPodium, GDE of Kotlin
+FunPodium, BDD, TDD real project
+FunPodium, vertx, quarkus, graalvm
 ```
