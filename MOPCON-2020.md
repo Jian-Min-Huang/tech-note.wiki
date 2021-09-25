@@ -30,7 +30,11 @@
 * https://docs.google.com/presentation/d/1U1bGWaFYvkhdqk3MOAy3eGOLRl4iwEmrXLWrIXOtiqI
 
 # Images
-![](https://github)
+![](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/mopcon5.jpg)
+![](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/mopcon4.jpg)
+![](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/mopcon3.jpg)
+![](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/mopcon2.jpg)
+![](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/mopcon1.jpg)
 
 # YouTube
 * https://www.youtube.com/watch?v=lQZSHfvp3lg
