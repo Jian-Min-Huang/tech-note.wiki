@@ -116,4 +116,6 @@ FunPodium, GDE of Kotlin
 FunPodium, BDD, TDD real project
 FunPodium, vertx, quarkus, graalvm
 FunPodium, ATDD, User Story
+SELF, Spring Framework 鐵人賽
+FunPodium, Frontend 重組，規劃公司方向
 ```
