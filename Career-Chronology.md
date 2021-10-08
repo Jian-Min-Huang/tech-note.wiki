@@ -118,4 +118,5 @@ FunPodium, vertx, quarkus, graalvm
 FunPodium, ATDD, User Story
 SELF, Spring Framework 鐵人賽
 FunPodium, Frontend 重組，規劃公司方向
+FunPodium, 思考的層次拉到經營者思維
 ```
