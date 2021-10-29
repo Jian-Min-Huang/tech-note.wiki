@@ -3,7 +3,7 @@
 * https://twjug.kktix.cc/events/twjug-lite-4
 
 # Avatar
-![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Avatar.jpg)
+![Avatar](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/Avatar-176.png)
 
 # About Me
 * TWJUG Slack, @Vincent Huang
