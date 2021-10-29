@@ -2,7 +2,7 @@
 * https://aaa
 
 # Avatar
-![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Avatar.jpg)
+![Avatar](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/gde_small.jpg)
 
 # About Me
 ```
