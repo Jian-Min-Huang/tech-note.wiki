@@ -121,3 +121,4 @@ FunPodium, Frontend 重組，規劃公司方向
 FunPodium, 思考的層次拉到經營者思維
 FunPodium, 用更高層次全局思考，Frontend Plan
 ```
+xxx, 成立公司
