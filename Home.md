@@ -1,6 +1,8 @@
 # Public Speaking
 
 # 2021
+* [MOPCON 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/MOPCON-2021)
+* [Modern Web 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/Modern-Web-2021)
 * [COSCUP 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/COSCUP-2021)
 
 # 2020
