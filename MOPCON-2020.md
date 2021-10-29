@@ -2,7 +2,7 @@
 * https://mopcon.org/2020/
 
 # Avatar
-![Avatar](https://github.com/Jian-Min-Huang/tech-note/blob/master/images/Avatar.jpg)
+![Avatar](https://raw.githubusercontent.com/Jian-Min-Huang/tech-note/master/images/Avatar-176.png)
 
 # About Me
 - 💎 https://jianminhuang.cc 🙋 You can find me via my personal page
