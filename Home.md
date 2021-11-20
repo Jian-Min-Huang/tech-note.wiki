@@ -4,7 +4,7 @@
 * [Kotlin 中文開發者大會](https://github.com/Jian-Min-Huang/tech-note/wiki/Kotlin-%E4%B8%AD%E6%96%87%E9%96%8B%E7%99%BC%E8%80%85%E5%A4%A7%E6%9C%83)
 * [MOPCON 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/MOPCON-2021)
 * [Modern Web 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/Modern-Web-2021)
-* [第13屆 IT邦幫忙鐵人賽 目錄]()
+* [第13屆 IT邦幫忙鐵人賽 目錄](https://github.com/Jian-Min-Huang/tech-note/wiki/%E7%AC%AC13%E5%B1%86-IT%E9%82%A6%E5%B9%AB%E5%BF%99%E9%90%B5%E4%BA%BA%E8%B3%BD-%E7%9B%AE%E9%8C%84)
 * [COSCUP 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/COSCUP-2021)
 
 # 2020
