@@ -18,7 +18,7 @@ aa
 ```
 
 # Slides
-* https://docs
+* https://docs.google.com/presentation/d/1DVy5xNOVCUDw_13KKlYSrzz4OyS_xDsF8VO0mV6pTcY/edit?usp=sharing
 
 # Sample Project
 * https://github.
