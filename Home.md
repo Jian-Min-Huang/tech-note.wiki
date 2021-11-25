@@ -1,6 +1,7 @@
 # Public Speaking
 
 # 2021
+* [GDG DevFest Taipei 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-DevFest-Taipei-2021)
 * [Kotlin 中文開發者大會](https://github.com/Jian-Min-Huang/tech-note/wiki/Kotlin-%E4%B8%AD%E6%96%87%E9%96%8B%E7%99%BC%E8%80%85%E5%A4%A7%E6%9C%83)
 * [MOPCON 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/MOPCON-2021)
 * [Modern Web 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/Modern-Web-2021)
