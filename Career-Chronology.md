@@ -124,4 +124,5 @@ FunPodium, 用更高層次全局思考，Frontend Plan
 ### purefunc 2021/12
 ```
 purefunc, 拔掉service回歸充血的Spring, FP, Arrow, Railway Oriented Programming
+purefunc, 91影音課程
 ```
