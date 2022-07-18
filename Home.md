@@ -9,17 +9,17 @@
 * [COSCUP 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/COSCUP-2021) / [👉 link](https://docs.google.com/presentation/d/1qc4-rkIpU97c9-X0WizyXF8GpBh7kYPgxh9UgWuOU2s)
 
 # 2020
-* [JCConf 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/JCConf-2020)
-* [TWJUG 2020 10](https://github.com/Jian-Min-Huang/tech-note/wiki/TWJUG-2020-10)
-* [MOPCON 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/MOPCON-2020)
-* [iThome Modern Web 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Modern-Web-2020)
-* [iThome Kubernetes Summit 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Kubernetes-Summit-2020)
-* [iThome Cloud Edge Summit Taiwan 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Cloud-Edge-Summit-Taiwan-2020)
-* [GDG Taipei 2020 03](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-Taipei-2020-03)
+* [JCConf 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/JCConf-2020) / [👉 link](https://docs.google.com/presentation/d/1_b6ptxJ3N1MCWvOmDbJuT1Gq-EA-n9DgG_6rsBiQ6Ok)
+* [TWJUG 2020 10](https://github.com/Jian-Min-Huang/tech-note/wiki/TWJUG-2020-10) / [👉 link](https://docs.google.com/presentation/d/1_b6ptxJ3N1MCWvOmDbJuT1Gq-EA-n9DgG_6rsBiQ6Ok)
+* [MOPCON 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/MOPCON-2020) / [👉 link](https://docs.google.com/presentation/d/1U1bGWaFYvkhdqk3MOAy3eGOLRl4iwEmrXLWrIXOtiqI)
+* [iThome Modern Web 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Modern-Web-2020) / [👉 link](https://docs.google.com/presentation/d/1YuhInsd_8ekxB6a3QXOVXN0-2sciuGmLMZkiX-98w9A)
+* [iThome Kubernetes Summit 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Kubernetes-Summit-2020) / [👉 link](https://docs.google.com/presentation/d/1bRqx27W5e6RA_4H9-ErrlzW0NwgZtmxH25apsxP85VQ)
+* [iThome Cloud Edge Summit Taiwan 2020](https://github.com/Jian-Min-Huang/tech-note/wiki/iThome-Cloud-Edge-Summit-Taiwan-2020) / [👉 link](https://docs.google.com/presentation/d/1eaz-S01QNJWUjXlNBhAmNP8lTP5-lKqBEJ1ffekLMO0)
+* [GDG Taipei 2020 03](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-Taipei-2020-03) / [👉 link](https://hackmd.io/@m_DutsiYQdSG0m1spz8yIQ/SyDTR6wBU#/)
 
 # 2019
 * [第11屆 IT邦幫忙鐵人賽 目錄](https://github.com/Jian-Min-Huang/tech-note/wiki/%E7%AC%AC11%E5%B1%86-IT%E9%82%A6%E5%B9%AB%E5%BF%99%E9%90%B5%E4%BA%BA%E8%B3%BD-%E7%9B%AE%E9%8C%84)
-* [GDG DevFest Kaohsiung 2019](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-DevFest-Kaohsiung-2019)
-* [GDG DevFest Taipei 2019](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-DevFest-Taipei-2019)
-* [JCConf 2019](https://github.com/Jian-Min-Huang/tech-note/wiki/JCConf-2019)
-* [TWJUG 2019 04](https://github.com/Jian-Min-Huang/tech-note/wiki/TWJUG-2019-04)
+* [GDG DevFest Kaohsiung 2019](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-DevFest-Kaohsiung-2019) / [👉 link]()
+* [GDG DevFest Taipei 2019](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-DevFest-Taipei-2019) / [👉 link]()
+* [JCConf 2019](https://github.com/Jian-Min-Huang/tech-note/wiki/JCConf-2019) / [👉 link]()
+* [TWJUG 2019 04](https://github.com/Jian-Min-Huang/tech-note/wiki/TWJUG-2019-04) / [👉 link]()
