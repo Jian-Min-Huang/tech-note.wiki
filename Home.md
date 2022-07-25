@@ -1,5 +1,8 @@
 # Public Speaking
 
+# 2022
+* Google I/O Extended'22 Taichung / [👉 link](https://docs.google.com/presentation/d/1R-nRP7SZyMxVqTWdSoUQmbVO9L952HZGC299bPPhrEU/edit?usp=sharing)
+
 # 2021
 * [GDG DevFest Taipei 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-DevFest-Taipei-2021) / [👉 link](https://docs.google.com/presentation/d/1SmP25GgNgC9aiKzO9hiphnmtbg8pYNSsXQahk0rCRiw)
 * [Kotlin 中文開發者大會](https://github.com/Jian-Min-Huang/tech-note/wiki/Kotlin-%E4%B8%AD%E6%96%87%E9%96%8B%E7%99%BC%E8%80%85%E5%A4%A7%E6%9C%83) / [👉 link](https://docs.google.com/presentation/d/1UPnFZb5WXkfoj7myZ-HyocWeD2rR3PLGvQ_qZPDLdGA)
