@@ -21,8 +21,8 @@
 # Slides
 * https://docs.google.com/presentation/d/1vud3rwy1TiUs8jGA-IqoO41pGgDRPmnHjtOiJtbFFkU
 
-# YouTube
-* https://www.youtube.com
-
 # Related Post
-* https//aaa
+* https://www.facebook.com/events/293615092305894/
+
+# Images
+![thumbnail_image003](https://user-images.githubusercontent.com/6296280/180697731-0fc7e691-da9a-4f1d-a1ce-fa9e5321b27a.jpeg)
