@@ -17,6 +17,9 @@
 資訊科技日新月異，過去十幾年流行的名詞一個接著一個。其中在 Deployment 這個面向更是飛躍式的躍進！新方法、新技術、新職缺等等都不斷地衝擊著我們這些身在其中的人。在這個議程裡想跟大家做一些回顧和多面向的思考，無論你是單純需要接觸或是日常工作，甚或你是流程的設計者或是帳單的負責者。
 ```
 
+# YouTube
+* https://www.youtube.com/watch?v=Ktw4OxsE9ug
+
 # Slides
 * https://docs.google.com/presentation/d/1DVy5xNOVCUDw_13KKlYSrzz4OyS_xDsF8VO0mV6pTcY
 
