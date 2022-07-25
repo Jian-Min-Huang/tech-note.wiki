@@ -14,9 +14,3 @@ Spring Framework 是現在 JVM 生態系最火紅的框架。在Spring 5之後�
 
 # Slides
 * https://docs.google.com/presentation/d/1UPnFZb5WXkfoj7myZ-HyocWeD2rR3PLGvQ_qZPDLdGA
-
-# YouTube
-* https://www.youtube.com
-
-# Related Post
-* https//aaa
