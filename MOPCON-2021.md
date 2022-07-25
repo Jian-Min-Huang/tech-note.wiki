@@ -20,8 +20,5 @@
 # Slides
 * https://docs.google.com/presentation/d/1DVy5xNOVCUDw_13KKlYSrzz4OyS_xDsF8VO0mV6pTcY
 
-# YouTube
-* https://www.youtube.com
-
 # Related Post
-* https//aaa
+* 
