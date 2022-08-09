@@ -1,7 +1,7 @@
 # Public Speaking
 
 # 2022
-* Google I/O Extended'22 Taichung / [👉 link](https://docs.google.com/presentation/d/1R-nRP7SZyMxVqTWdSoUQmbVO9L952HZGC299bPPhrEU/edit?usp=sharing)
+* [Google I/O Extended'22 Taichung](https://gdg.community.dev/events/details/google-gdg-taichung-presents-google-io-extended22/) / [👉 link](https://docs.google.com/presentation/d/1R-nRP7SZyMxVqTWdSoUQmbVO9L952HZGC299bPPhrEU/edit?usp=sharing)
 
 # 2021
 * [GDG DevFest Taipei 2021](https://github.com/Jian-Min-Huang/tech-note/wiki/GDG-DevFest-Taipei-2021) / [👉 link](https://docs.google.com/presentation/d/1SmP25GgNgC9aiKzO9hiphnmtbg8pYNSsXQahk0rCRiw)
