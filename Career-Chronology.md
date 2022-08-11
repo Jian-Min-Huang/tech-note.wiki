@@ -121,8 +121,11 @@ FunPodium, Frontend 重組，規劃公司方向
 FunPodium, 思考的層次拉到經營者思維
 FunPodium, 用更高層次全局思考，Frontend Plan
 ```
-### purefunc 2021/12
+### $_purefunc 2021/12
 ```
-purefunc, 拔掉service回歸充血的Spring, FP, Arrow, Railway Oriented Programming
-purefunc, 91影音課程
+$_purefunc, 拔掉service回歸充血的Spring, FP, Arrow, Railway Oriented Programming
+$_purefunc, 91影音課程
+$_purefunc, 慣老闆
+$_purefunc, Kotlin + Arrow + (Spring + Quarkus)
+$_purefunc, DDD real project
 ```
