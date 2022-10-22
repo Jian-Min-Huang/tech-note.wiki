@@ -125,7 +125,8 @@ FunPodium, 用更高層次全局思考，Frontend Plan
 ```
 $_purefunc, 拔掉service回歸充血的Spring, FP, Arrow, Railway Oriented Programming
 $_purefunc, 91影音課程
-$_purefunc, 慣老闆
+$_purefunc, 慣老闆的各種思維和技能
 $_purefunc, Kotlin + Arrow + (Spring + Quarkus)
 $_purefunc, DDD real project
+$_purefunc, Event Storming, Domain Storetelling, CA, Example Mapping
 ```
