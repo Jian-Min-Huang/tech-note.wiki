@@ -8,7 +8,7 @@
 * [👉 Slides](https://docs.google.com/presentation/d/1UPnFZb5WXkfoj7myZ-HyocWeD2rR3PLGvQ_qZPDLdGA) / [Kotlin 中文開發者大會](https://taiwan-kotlin-user-group.github.io/mini-conf-2021/)
 * [👉 Slides](https://docs.google.com/presentation/d/1DVy5xNOVCUDw_13KKlYSrzz4OyS_xDsF8VO0mV6pTcY) / [MOPCON 2021](https://mopcon.org/2021)
 * [👉 Slides](https://docs.google.com/presentation/d/1vud3rwy1TiUs8jGA-IqoO41pGgDRPmnHjtOiJtbFFkU) / [Modern Web 2021](https://modernweb.ithome.com.tw/)
-* [👉 Slides](https://ithelp.ithome.com.tw/users/20119361/ironman/3973) / [第13屆 IT邦幫忙鐵人賽](https://ithelp.ithome.com.tw/users/20119361/ironman/3973)
+* [👉 Slides](https://github.com/Jian-Min-Huang/tech-note/wiki/%E7%AC%AC13%E5%B1%86-IT%E9%82%A6%E5%B9%AB%E5%BF%99%E9%90%B5%E4%BA%BA%E8%B3%BD-%E7%9B%AE%E9%8C%84) / [第13屆 IT邦幫忙鐵人賽](https://ithelp.ithome.com.tw/users/20119361/ironman/3973)
 * [👉 Slides](https://docs.google.com/presentation/d/1qc4-rkIpU97c9-X0WizyXF8GpBh7kYPgxh9UgWuOU2s) / [COSCUP 2021](https://coscup.org/2021/zh-TW/)
 
 # 2020
