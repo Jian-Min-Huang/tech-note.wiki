@@ -12,11 +12,11 @@
 * [👉 Slides](https://docs.google.com/presentation/d/1qc4-rkIpU97c9-X0WizyXF8GpBh7kYPgxh9UgWuOU2s) / [COSCUP 2021]()
 
 # 2020
-* [👉 Slides](https://docs.google.com/presentation/d/1_b6ptxJ3N1MCWvOmDbJuT1Gq-EA-n9DgG_6rsBiQ6Ok) / [JCConf 2020]()
-* [👉 Slides](https://docs.google.com/presentation/d/1_b6ptxJ3N1MCWvOmDbJuT1Gq-EA-n9DgG_6rsBiQ6Ok) / [TWJUG 2020 10]()
-* [👉 Slides](https://docs.google.com/presentation/d/1U1bGWaFYvkhdqk3MOAy3eGOLRl4iwEmrXLWrIXOtiqI) / [MOPCON 2020]()
-* [👉 Slides](https://docs.google.com/presentation/d/1YuhInsd_8ekxB6a3QXOVXN0-2sciuGmLMZkiX-98w9A) / [iThome Modern Web 2020]()
-* [👉 Slides](https://docs.google.com/presentation/d/1bRqx27W5e6RA_4H9-ErrlzW0NwgZtmxH25apsxP85VQ) / [iThome Kubernetes Summit 2020]()
+* [👉 Slides](https://docs.google.com/presentation/d/1_b6ptxJ3N1MCWvOmDbJuT1Gq-EA-n9DgG_6rsBiQ6Ok) / [JCConf 2020](https://jcconf.tw/2020/)
+* [👉 Slides](https://docs.google.com/presentation/d/1_b6ptxJ3N1MCWvOmDbJuT1Gq-EA-n9DgG_6rsBiQ6Ok) / [TWJUG 2020 10](https://twjug.kktix.cc/events/twjug202010)
+* [👉 Slides](https://docs.google.com/presentation/d/1U1bGWaFYvkhdqk3MOAy3eGOLRl4iwEmrXLWrIXOtiqI) / [MOPCON 2020](https://mopcon.org/2020/)
+* [👉 Slides](https://docs.google.com/presentation/d/1YuhInsd_8ekxB6a3QXOVXN0-2sciuGmLMZkiX-98w9A) / [iThome Modern Web 2020](https://modernweb.tw/2020/index.html)
+* [👉 Slides](https://docs.google.com/presentation/d/1bRqx27W5e6RA_4H9-ErrlzW0NwgZtmxH25apsxP85VQ) / [iThome Kubernetes Summit 2020](https://k8s.ithome.com.tw//2020/index.html)
 * [👉 Slides](https://docs.google.com/presentation/d/1eaz-S01QNJWUjXlNBhAmNP8lTP5-lKqBEJ1ffekLMO0) / [iThome Cloud Edge Summit Taiwan 2020](https://cloudsummit.ithome.com.tw/2020/)
 * [👉 Slides](https://hackmd.io/@m_DutsiYQdSG0m1spz8yIQ/SyDTR6wBU#/) / [GDG Taipei 2020 03]()
 
