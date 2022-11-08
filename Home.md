@@ -4,7 +4,7 @@
 * [👉 Slides](https://docs.google.com/presentation/d/1R-nRP7SZyMxVqTWdSoUQmbVO9L952HZGC299bPPhrEU) / [Google I/O Extended'22 Taichung]()
 
 # 2021
-* [👉 Slides](https://docs.google.com/presentation/d/1SmP25GgNgC9aiKzO9hiphnmtbg8pYNSsXQahk0rCRiw) / [GDG DevFest Taipei 2021]()
+* [👉 Slides](https://docs.google.com/presentation/d/1SmP25GgNgC9aiKzO9hiphnmtbg8pYNSsXQahk0rCRiw) / [GDG DevFest Taipei 2021](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-21/)
 * [👉 Slides](https://docs.google.com/presentation/d/1UPnFZb5WXkfoj7myZ-HyocWeD2rR3PLGvQ_qZPDLdGA) / [Kotlin 中文開發者大會]()
 * [👉 Slides](https://docs.google.com/presentation/d/1DVy5xNOVCUDw_13KKlYSrzz4OyS_xDsF8VO0mV6pTcY) / [MOPCON 2021]()
 * [👉 Slides](https://docs.google.com/presentation/d/1vud3rwy1TiUs8jGA-IqoO41pGgDRPmnHjtOiJtbFFkU) / [Modern Web 2021]()
@@ -18,7 +18,7 @@
 * [👉 Slides](https://docs.google.com/presentation/d/1YuhInsd_8ekxB6a3QXOVXN0-2sciuGmLMZkiX-98w9A) / [iThome Modern Web 2020](https://modernweb.tw/2020/index.html)
 * [👉 Slides](https://docs.google.com/presentation/d/1bRqx27W5e6RA_4H9-ErrlzW0NwgZtmxH25apsxP85VQ) / [iThome Kubernetes Summit 2020](https://k8s.ithome.com.tw//2020/index.html)
 * [👉 Slides](https://docs.google.com/presentation/d/1eaz-S01QNJWUjXlNBhAmNP8lTP5-lKqBEJ1ffekLMO0) / [iThome Cloud Edge Summit Taiwan 2020](https://cloudsummit.ithome.com.tw/2020/)
-* [👉 Slides](https://hackmd.io/@m_DutsiYQdSG0m1spz8yIQ/SyDTR6wBU#/) / [GDG Taipei 2020 03]()
+* [👉 Slides](https://hackmd.io/@m_DutsiYQdSG0m1spz8yIQ/SyDTR6wBU#/) / [GDG Taipei 2020 03](https://twjug.kktix.cc/events/twjug-lite-11)
 
 # 2019
 * [👉 Slides](https://github.com/Jian-Min-Huang/tech-note/wiki/%E7%AC%AC11%E5%B1%86-IT%E9%82%A6%E5%B9%AB%E5%BF%99%E9%90%B5%E4%BA%BA%E8%B3%BD-%E7%9B%AE%E9%8C%84) / [第11屆 IT邦幫忙鐵人賽](https://ithelp.ithome.com.tw/users/20119361/ironman/2148)
