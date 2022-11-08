@@ -8,7 +8,7 @@
 * [👉 Slides](https://docs.google.com/presentation/d/1UPnFZb5WXkfoj7myZ-HyocWeD2rR3PLGvQ_qZPDLdGA) / [Kotlin 中文開發者大會]()
 * [👉 Slides](https://docs.google.com/presentation/d/1DVy5xNOVCUDw_13KKlYSrzz4OyS_xDsF8VO0mV6pTcY) / [MOPCON 2021]()
 * [👉 Slides](https://docs.google.com/presentation/d/1vud3rwy1TiUs8jGA-IqoO41pGgDRPmnHjtOiJtbFFkU) / [Modern Web 2021]()
-* [👉 Slides]() / [第13屆 IT邦幫忙鐵人賽 目錄]()
+* [👉 Slides]() / [第13屆 IT邦幫忙鐵人賽]()
 * [👉 Slides](https://docs.google.com/presentation/d/1qc4-rkIpU97c9-X0WizyXF8GpBh7kYPgxh9UgWuOU2s) / [COSCUP 2021]()
 
 # 2020
@@ -21,7 +21,7 @@
 * [👉 Slides](https://hackmd.io/@m_DutsiYQdSG0m1spz8yIQ/SyDTR6wBU#/) / [GDG Taipei 2020 03]()
 
 # 2019
-* [👉 Slides](https://github.com/Jian-Min-Huang/tech-note/wiki/%E7%AC%AC11%E5%B1%86-IT%E9%82%A6%E5%B9%AB%E5%BF%99%E9%90%B5%E4%BA%BA%E8%B3%BD-%E7%9B%AE%E9%8C%84) / [第11屆 IT邦幫忙鐵人賽 目錄](https://ithelp.ithome.com.tw/users/20119361/ironman/2148)
+* [👉 Slides](https://github.com/Jian-Min-Huang/tech-note/wiki/%E7%AC%AC11%E5%B1%86-IT%E9%82%A6%E5%B9%AB%E5%BF%99%E9%90%B5%E4%BA%BA%E8%B3%BD-%E7%9B%AE%E9%8C%84) / [第11屆 IT邦幫忙鐵人賽](https://ithelp.ithome.com.tw/users/20119361/ironman/2148)
 * [👉 Slides](https://docs.google.com/presentation/d/1BFu5rNiIRtG3b5T3AuPtwSAhgMAvhOg8JlzZMgVtIF8) / [GDG DevFest Kaohsiung 2019](https://devfest-tw.appspot.com/kaohsiung)
 * [👉 Slides](https://docs.google.com/presentation/d/1sjgZOPyuXML72YTnpivQ-2dgHomgH7vkeN1au77iCu4) / [GDG DevFest Taipei 2019](https://devfest-tw.appspot.com/taipei)
 * [👉 Slides](https://docs.google.com/presentation/d/1PtIvXDpw8TGJRA1-ntcQETWLnbrfWlay5haxacoFWho) / [JCConf 2019](https://jcconf.tw/2019/)
