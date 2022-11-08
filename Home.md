@@ -1,7 +1,7 @@
 # Public Speaking
 
 # 2022
-* [👉 Slides](https://docs.google.com/presentation/d/1R-nRP7SZyMxVqTWdSoUQmbVO9L952HZGC299bPPhrEU) / [Google I/O Extended'22 Taichung]()
+* [👉 Slides](https://docs.google.com/presentation/d/1R-nRP7SZyMxVqTWdSoUQmbVO9L952HZGC299bPPhrEU) / [Google I/O Extended'22 Taichung](https://gdg.community.dev/events/details/google-gdg-taichung-presents-google-io-extended22/)
 
 # 2021
 * [👉 Slides](https://docs.google.com/presentation/d/1SmP25GgNgC9aiKzO9hiphnmtbg8pYNSsXQahk0rCRiw) / [GDG DevFest Taipei 2021](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-21/)
