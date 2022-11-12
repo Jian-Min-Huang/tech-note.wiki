@@ -1,6 +1,7 @@
 # Public Speaking
 
 # 2022
+* [👉 Slides](https://docs.google.com/presentation/d/1JKhP5NEqw9rrX-7vSwwJQSX4u9tn48TqLQTscZjYv6M) / [Will 保哥的技術交流中心 X 純函式](https://fb.watch/gKWaJy07di/)
 * [👉 Slides](https://docs.google.com/presentation/d/1H3MbEs_xdDcRaBtJ3aqCC121nYU_5ZqP6JdNsRQftfA) / [MOPCON 2022](https://mopcon.org/2022/)
 * [👉 Slides](https://docs.google.com/presentation/d/1DtjFhlGbs12HvlO4q5cma7VZcuaJkcBOemMeL5JWetY) / [JCConf 2022](https://jcconf.tw/2022/)
 * [👉 Slides](https://docs.google.com/presentation/d/1R-nRP7SZyMxVqTWdSoUQmbVO9L952HZGC299bPPhrEU) / [Google I/O Extended'22 Taichung](https://gdg.community.dev/events/details/google-gdg-taichung-presents-google-io-extended22/)
