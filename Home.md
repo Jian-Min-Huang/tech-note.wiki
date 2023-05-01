@@ -1,8 +1,8 @@
 # Public Speaking
 
 # 2023
-* [👉 Slides](https://docs.google.com/presentation/d/19L3qmLbKYLmyD072owXfEwcCspRQK_LibnFuHPlUhgY) / [DevOps Taiwan, Copilot 交流]
-* [👉 Slides](https://docs.google.com/presentation/d/1m2LzC1bYmTWIChrB7CjMiQnExCukBvKH5h9W-2lyxcI) / [Kotlin Meetup 202302]
+* [👉 Slides](https://docs.google.com/presentation/d/19L3qmLbKYLmyD072owXfEwcCspRQK_LibnFuHPlUhgY) / [DevOps Taiwan, Copilot 交流](https://devops.kktix.cc/events/meetup-50)
+* [👉 Slides](https://docs.google.com/presentation/d/1m2LzC1bYmTWIChrB7CjMiQnExCukBvKH5h9W-2lyxcI) / [Kotlin Meetup 202302](https://gdg.community.dev/events/details/google-gdg-taipei-presents-kotlin-meetup-9/)
 
 # 2022
 * [👉 Slides](https://docs.google.com/presentation/d/1JKhP5NEqw9rrX-7vSwwJQSX4u9tn48TqLQTscZjYv6M) / [Will 保哥的技術交流中心 X 純函式](https://fb.watch/gKWaJy07di/)
