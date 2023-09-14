@@ -1,6 +1,8 @@
 # Public Speaking
 
 # 2023
+* [``👉 Slides``]() / [``JCConf 2023``](https://jcconf.tw/2023/)
+* [``👉 Slides``](https://docs.google.com/presentation/d/1BCa2Oy2xxIXdo6iIgwyMetgNFPJZ6oL112CXwn-o56M) / [``DDDesign TW Conference 2023``](https://conference.ddd-tw.com/2023/)
 * [``👉 Slides``](https://docs.google.com/presentation/d/1zUyCEVU3n4TT6ljJk4gmbJ47fl8I4ug9PRxJKsJsBgM) / [``Kotlin Annual Meetup 2023``](https://gdg.community.dev/events/details/google-gdg-taipei-presents-kotlin-annual-meetup-2023/)
 * [``👉 Slides``]() / [``KotlinConf 2023 Global Watch Party``](https://gdg.community.dev/events/details/google-gdg-taipei-presents-kotlin-meetup-kotlinconf-2023-global-watch-party/)
 * [``👉 Slides``](https://docs.google.com/presentation/d/19L3qmLbKYLmyD072owXfEwcCspRQK_LibnFuHPlUhgY) / [``DevOps Taiwan, Copilot 交流``](https://devops.kktix.cc/events/meetup-50)
