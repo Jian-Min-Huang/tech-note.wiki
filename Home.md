@@ -1,5 +1,8 @@
 # Public Speaking
 
+# 2025, 1
+* [```👉 Slides```](https://docs.google.com/presentation/d/1_K3on0yfvzXu19nX3nIbJmQfrSGyi2qtRckVb13x-w0) / [```JCConf 2025```](https://jcconf.tw/2025/)
+
 # 2023, 9
 * [```👉 Slides```](https://docs.google.com/presentation/d/1-NiK_qBK1CFlIllbAwisGjfaVN_2K7-fSA8E4gh4lX8) / [```GDG DevFest Taipei 2023```](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2023/)
 * [```👉 Slides```](https://docs.google.com/presentation/d/1-NiK_qBK1CFlIllbAwisGjfaVN_2K7-fSA8E4gh4lX8) / [```GDG DevFest Taichung 2023```](https://gdg.community.dev/events/details/google-gdg-taichung-presents-devfest-taichung-2023/)
